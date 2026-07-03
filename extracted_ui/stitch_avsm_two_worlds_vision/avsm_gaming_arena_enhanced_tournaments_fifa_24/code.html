@@ -1,0 +1,469 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AVSM GAMING ARENA | High-Octane Digital Entertainment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Poppins:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#490080",
+                    "on-tertiary-container": "#a04def",
+                    "primary-fixed-dim": "#c3c5da",
+                    "secondary-fixed": "#ffdfa0",
+                    "tertiary-fixed-dim": "#ddb7ff",
+                    "on-background": "#e5e2e3",
+                    "on-secondary-container": "#433000",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "primary-fixed": "#dfe1f6",
+                    "surface-container": "#201f21",
+                    "on-tertiary-fixed": "#2c0051",
+                    "on-secondary-fixed": "#261a00",
+                    "on-surface": "#e5e2e3",
+                    "tertiary": "#ddb7ff",
+                    "on-secondary": "#402d00",
+                    "surface-tint": "#c3c5da",
+                    "inverse-on-surface": "#313031",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-container": "#050816",
+                    "primary": "#c3c5da",
+                    "surface-bright": "#3a393a",
+                    "background": "#131314",
+                    "outline-variant": "#46464c",
+                    "surface-container-high": "#2a2a2b",
+                    "on-surface-variant": "#c7c6cd",
+                    "surface-variant": "#353436",
+                    "secondary-container": "#c59300",
+                    "on-error": "#690005",
+                    "on-primary-container": "#75788a",
+                    "surface-container-low": "#1c1b1d",
+                    "on-primary-fixed": "#171b2a",
+                    "error-container": "#93000a",
+                    "surface": "#131314",
+                    "surface-container-highest": "#353436",
+                    "outline": "#919097",
+                    "on-tertiary-fixed-variant": "#6900b3",
+                    "inverse-primary": "#5a5e6f",
+                    "error": "#ffb4ab",
+                    "tertiary-container": "#120026",
+                    "on-primary-fixed-variant": "#434657",
+                    "surface-container-lowest": "#0e0e0f",
+                    "secondary": "#f6be39",
+                    "surface-dim": "#131314",
+                    "on-primary": "#2c303f",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#f6be39",
+                    "inverse-surface": "#e5e2e3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "component-gap": "32px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "section-gap": "120px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "subhead-lg": ["Poppins"],
+                    "display-hero": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "label-caps": ["Poppins"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "subhead-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #050816;
+            color: #e5e2e3;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .gaming-gradient {
+            background: linear-gradient(135deg, #a04def 0%, #00d2ff 100%);
+        }
+        .gaming-glow {
+            box-shadow: 0 0 15px rgba(160, 77, 239, 0.5);
+        }
+        .hero-mesh {
+            background-image: radial-gradient(circle at 20% 30%, rgba(160, 77, 239, 0.15) 0%, transparent 50%),
+                              radial-gradient(circle at 80% 70%, rgba(212, 160, 23, 0.1) 0%, transparent 50%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-5 md:px-margin-desktop h-20 bg-background/20 backdrop-blur-xl border-b border-white/10 z-50">
+<div class="font-display-hero text-headline-md md:text-headline-md bg-gradient-to-br from-secondary to-secondary-container bg-clip-text text-transparent">
+            AVSM GROUPS
+        </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-label-caps text-label-caps" href="#">Who We Are</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">Our Businesses</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">Projects</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">Careers</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+
+<button class="md:hidden text-secondary" id="menu-toggle">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Drawer -->
+<div class="fixed right-[-100%] top-0 h-full w-80 bg-surface-container-lowest backdrop-blur-2xl z-[60] p-8 transition-all duration-300 border-l border-white/10 shadow-navigation" id="mobile-drawer" style="right: -100%;">
+<div class="flex justify-between items-center mb-12">
+<span class="font-headline-md text-secondary">AVSM GROUPS</span>
+<button class="text-on-surface-variant" id="close-drawer"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="flex flex-col gap-6">
+<a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg hover:text-secondary p-3 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">info</span> Who We Are
+            </a>
+<a class="flex items-center gap-4 bg-secondary-container/20 text-secondary rounded-lg p-3 font-subhead-lg text-subhead-lg transition-colors" href="#">
+<span class="material-symbols-outlined">business_center</span> Our Businesses
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg hover:text-secondary p-3 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">architecture</span> Projects
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg hover:text-secondary p-3 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">work</span> Careers
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg hover:text-secondary p-3 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span> Contact
+            </a>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative min-h-screen pt-32 pb-section-gap px-5 md:px-margin-desktop hero-mesh flex flex-col md:flex-row items-center overflow-hidden">
+<div class="w-full md:w-1/2 z-10 text-center md:text-left">
+<p class="font-label-caps text-label-caps text-secondary tracking-widest mb-4 opacity-80 uppercase">Welcome to AVSM Gaming Arena</p>
+<h1 class="font-display-hero text-headline-lg-mobile md:text-display-hero text-white mb-6 uppercase tracking-tighter">
+                GAME. COMPETE.<br>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-on-tertiary-container to-secondary">CONQUER.</span>
+</h1>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-lg mb-10 mx-auto md:mx-0">
+                Experience the next generation of gaming with high-performance setups, ultra-realistic simulations, and a community of champions.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+<button class="gaming-gradient gaming-glow text-white font-bold py-4 px-10 rounded-full transition-transform hover:scale-105 active:scale-95">
+                    BOOK YOUR PLAYTIME
+                </button>
+<button class="bg-white/5 border border-white/20 text-white font-bold py-4 px-10 rounded-full hover:bg-white/10 transition-all">
+                    EXPLORE ARENA
+                </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative mt-12 md:mt-0 flex justify-center">
+<div class="relative w-full max-w-xl aspect-square">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-[2]"></div>
+<img class="w-full h-full object-contain rounded-3xl z-[1] drop-shadow-[0_0_50px_rgba(160,77,239,0.4)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0rLHftidlZi3hARjXSHuqyC6ly-1AlHxDG-DB7UJFEH0y8q7yu4ZaTavibDDFEjkGTCkOvsBhn40wPRNu3ZIMaJFIDjiGYi2d_JfSZxDwsAgSudTBNR_sS1pvSxWtOzC8NWOhgZOhIG-AqWnxDXjVF7l-oc51R0iwbVGZzsf1bp0PfbWx_lz2p55-_WJd9QgqNCcRs0VoPneaWh45szs8Kk5OGSFMVPp4mKwPCUDAPSK4kBa4bYhwSJBuMBJ1OkI1QMPb7Nnjd8Q">
+<div class="absolute -top-10 -right-5 w-24 h-24 glass-card rounded-2xl flex items-center justify-center animate-bounce duration-[3000ms]">
+<span class="material-symbols-outlined text-4xl text-secondary">sports_esports</span>
+</div>
+<div class="absolute bottom-10 -left-10 w-20 h-20 glass-card rounded-full flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-3xl text-on-tertiary-container">precision_manufacturing</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="px-5 md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="glass-card p-8 rounded-2xl text-center border-b-2 border-secondary/30">
+<p class="font-display-hero text-headline-md text-secondary mb-2">1000+</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Happy Gamers</p>
+</div>
+<div class="glass-card p-8 rounded-2xl text-center border-b-2 border-on-tertiary-container/30">
+<p class="font-display-hero text-headline-md text-on-tertiary-container mb-2">20+</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Premium Setups</p>
+</div>
+<div class="glass-card p-8 rounded-2xl text-center border-b-2 border-secondary/30">
+<p class="font-display-hero text-headline-md text-secondary mb-2">15+</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Tournaments</p>
+</div>
+<div class="glass-card p-8 rounded-2xl text-center border-b-2 border-on-tertiary-container/30">
+<div class="flex justify-center items-center gap-1 mb-2">
+<p class="font-display-hero text-headline-md text-on-tertiary-container">5</p>
+<span class="material-symbols-outlined text-on-tertiary-container">star</span>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Google Rating</p>
+</div>
+</div>
+</section>
+<!-- Tournament Highlight -->
+<section class="px-5 md:px-margin-desktop py-section-gap">
+<div class="text-center mb-16">
+<h2 class="font-display-hero text-5xl md:text-7xl italic uppercase font-bold tracking-tighter bg-gradient-to-r from-on-tertiary-container to-error bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(147,0,10,0.8)]">
+    Tournaments
+  </h2>
+</div>
+<div class="glass-card rounded-[40px] p-6 md:p-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-[120px]"></div>
+<div class="flex overflow-x-auto gap-8 pb-8 w-full relative z-10 scrollbar-hide snap-x">
+  <!-- FIFA 24 Tournament -->
+  <div class="glass-card group overflow-hidden rounded-2xl border border-white/10 hover:border-secondary/50 transition-all flex flex-col min-w-[320px] md:min-w-[380px] snap-center">
+    <div class="h-48 overflow-hidden relative">
+      <img alt="FIFA 24 Action" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM-Oss5Xc0WWEsfE00EvLpepmsqnsNOTTVl8t-TxwsxLZ_QE_gCKPwb3sGRd7BuLhASOu8lNmRayJce6DQM4kmtnTBQGg_Jp4nHO0EAfQko-ZgUR1pAHfzrDHK0LMeDwdIFI_Qnemze3uM7-yt9qz1vYB6GXkebfq6P-oeqsMoKPfkTlP0GgNhyTtLQVl-mtqBo-bZTPj-CyAGPnjh6QZAKC2u527Y0WCFuUbCUEv_ZZ6qavcjZMsqU5uzfP8jdBBlM08WQHOJ3_Y">
+      <div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 rounded font-bold text-xs">MAY 25</div>
+    </div>
+    <div class="p-6">
+      <h3 class="font-headline-md text-white text-xl mb-4">FIFA 24 TOURNAMENT</h3>
+      <div class="space-y-2 mb-6">
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Single Player</span><span class="text-white font-bold">₹149</span></p>
+      </div>
+      <div class="bg-secondary/10 p-4 rounded-xl border border-secondary/20">
+        <p class="text-secondary font-label-caps text-[10px] mb-2">PRIZE POOL (OPEN CATEGORY)</p>
+        <div class="flex justify-between text-sm">
+          <span class="text-white font-bold">Champion: ₹1000</span>
+          <span class="text-on-surface-variant">Runner Up: ₹500</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PS2 WWE LEAGUE -->
+  <div class="glass-card group overflow-hidden rounded-2xl border border-white/10 hover:border-secondary/50 transition-all flex flex-col min-w-[320px] md:min-w-[380px] snap-center">
+    <div class="h-48 overflow-hidden relative">
+      <img alt="WWE Wrestling Ring" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQiPVDe8R6NxSB0-978K5zVbf62UVEtyn0k_HAkMw1QNdKJCOtL7ogyAISNoGQVTM8QlkVy6cFt0StMr7pq2gaUoFKqMSHe3nwkvwVX0Y1USJuyqxXRRux_vtj8gGcVQbJ-iB19ygWdY7Zricrlwh5ejDucZgiBCYlrfGNHagI2mJ0Bc6yXzejG3fgorytTHw7iK_I6qSsLlb53pL57ujx05HYjrBhRko4_RwkzOgar2fOnMN5STaNEmmEM4jg87ee3W7HgIIWhxU">
+      <div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 rounded font-bold text-xs">JUNE 19</div>
+    </div>
+    <div class="p-6">
+      <h3 class="font-headline-md text-white text-xl mb-4">PS2 WWE LEAGUE</h3>
+      <div class="space-y-2 mb-6">
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Single Player</span><span class="text-white font-bold">₹99</span></p>
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Tag Team</span><span class="text-white font-bold">₹149</span></p>
+      </div>
+      <div class="bg-secondary/10 p-4 rounded-xl border border-secondary/20">
+        <p class="text-secondary font-label-caps text-[10px] mb-2">PRIZE POOL (JUNIOR CATEGORY)</p>
+        <div class="flex justify-between text-sm">
+          <span class="text-white font-bold">Champion: ₹500</span>
+          <span class="text-on-surface-variant">Runner Up: ₹250</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FC 26 (EA SPORTS) -->
+  <div class="glass-card group overflow-hidden rounded-2xl border border-white/10 hover:border-secondary/50 transition-all flex flex-col min-w-[320px] md:min-w-[380px] snap-center">
+    <div class="h-48 overflow-hidden relative">
+      <img alt="FC 26 Soccer Action" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQA4OxO8MVlzR9U1iP0QgDtav-BsmKWuVhmI4IJTHvmG1t2NHyDZ3KtXO4_3btgRNBm-5a0SyDGArRGqmr0ndjoBavLPWKNLKsicNo2ajyh4EF9R2-VjhqqBJDg5eV929v2JBCGeJrC7li6vV1d3OMgnLQfy9FaR5OKNFiM3YESKnsA-P9qkWkT8U8oQMw0MKxqKa-qEj8Gb7x3D-lCeGs3vJWQuDoPADEiKWDLYu_aTRDDhnAOlZXr5GoLEE4sw0muON6lewURlU">
+      <div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 rounded font-bold text-xs">JUNE 20</div>
+    </div>
+    <div class="p-6">
+      <h3 class="font-headline-md text-white text-xl mb-4">FC 26 (EA SPORTS)</h3>
+      <div class="space-y-2 mb-6">
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Single Player</span><span class="text-white font-bold">₹149</span></p>
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">2v2 Team</span><span class="text-white font-bold">₹299</span></p>
+      </div>
+      <div class="bg-secondary/10 p-4 rounded-xl border border-secondary/20">
+        <p class="text-secondary font-label-caps text-[10px] mb-2">PRIZE POOL (OPEN CATEGORY)</p>
+        <div class="flex justify-between text-sm">
+          <span class="text-white font-bold">Champion: ₹1000</span>
+          <span class="text-on-surface-variant">Runner Up: ₹500</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CRICKET 26 -->
+  <div class="glass-card group overflow-hidden rounded-2xl border border-white/10 hover:border-secondary/50 transition-all flex flex-col min-w-[320px] md:min-w-[380px] snap-center">
+    <div class="h-48 overflow-hidden relative">
+      <img alt="Cricket Stadium" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbHt-VNooN92K5zgJhNjL3QPWkScoF2E2L2BPYXPVvAnWaHreijS2zVy2N-kHjE8RkItdMzVORXiZdoaZ4MQWakSL6_5Kclsh-yl5GAFFTocaLYDAyvIZXIVLNjMNre6gbkT84AUFCyT1J4LH2-dePqvWU4_zuaVvto22Mu4qj4zdf5KwBawPOQ2mJrDo7bLzPnG9RJyO7Xx6JaAgBBdOFJBwwzAVrnCzPiVBwPMYl86RVU9jLL43Gy2_d4EQWiyGyc79XfzSNukQ">
+      <div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 rounded font-bold text-xs">JUNE 21</div>
+    </div>
+    <div class="p-6">
+      <h3 class="font-headline-md text-white text-xl mb-4">CRICKET 26</h3>
+      <div class="space-y-2 mb-6">
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Single Player</span><span class="text-white font-bold">₹149</span></p>
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Team Entry</span><span class="text-white font-bold">₹299</span></p>
+      </div>
+      <div class="bg-secondary/10 p-4 rounded-xl border border-secondary/20">
+        <p class="text-secondary font-label-caps text-[10px] mb-2">PRIZE POOL (OPEN CATEGORY)</p>
+        <div class="flex justify-between text-sm">
+          <span class="text-white font-bold">Champion: ₹1000</span>
+          <span class="text-on-surface-variant">Runner Up: ₹500</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RACING SIMULATOR -->
+  <div class="glass-card group overflow-hidden rounded-2xl border border-white/10 hover:border-secondary/50 transition-all flex flex-col min-w-[320px] md:min-w-[380px] snap-center">
+    <div class="h-48 overflow-hidden relative">
+      <img alt="Racing Simulator Cockpit" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBu-BSk3qDMJeBrfazMZkEhyaMj6eA2R8dNkClow2GfnkGA3_aZpF8a248nnw4MCzb0aiJ934IkSqZibzQEh6F4ByFG234tqp3hFfPzrS-88gEcgp1IRFnFR45Tnlz6OpzHfwAX-Y0dRzU7XVf4eYebuuR9jD2MHNtLEucmrPa6wXYtwcG-AUlvTXdQ55pe5ZjmdaAmPgpkdfnW3vZBfrT-NcmFAYOl6USAPQj5drFi9NDExek0QdXZ-CX-GPZCA0_YRQ7fUYFRVA">
+      <div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 rounded font-bold text-xs">JUNE 19-21</div>
+    </div>
+    <div class="p-6">
+      <h3 class="font-headline-md text-white text-xl mb-4">RACING SIMULATOR</h3>
+      <div class="space-y-2 mb-6">
+        <p class="text-on-surface-variant text-sm flex justify-between"><span class="">Solo Challenge</span><span class="text-white font-bold">₹249</span></p>
+        <p class="text-on-surface-variant text-xs italic opacity-70">Open for all categories</p>
+      </div>
+      <div class="bg-secondary/10 p-4 rounded-xl border border-secondary/20">
+        <p class="text-secondary font-label-caps text-[10px] mb-2">PRIZE POOL (SIMULATOR)</p>
+        <div class="flex justify-between text-sm">
+          <span class="text-white font-bold">Champion: ₹1500</span>
+          <span class="text-on-surface-variant">Runner Up: ₹500</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Special Offer Card -->
+<div class="mt-16 w-full relative z-10">
+  <div class="text-center mb-10">
+    <h3 class="font-label-caps text-secondary tracking-widest uppercase mb-2">Tournament Highlights</h3>
+    <div class="h-1 w-20 bg-secondary mx-auto rounded-full"></div>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center group hover:border-secondary/50 transition-all">
+      <div class="w-16 h-16 rounded-full bg-secondary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-secondary text-3xl">payments</span>
+      </div>
+      <h4 class="font-subhead-lg text-white mb-2">Exciting Cash Prizes</h4>
+      <p class="text-on-surface-variant text-sm">Compete for massive prize pools in every major event.</p>
+    </div>
+    <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center group hover:border-secondary/50 transition-all">
+      <div class="w-16 h-16 rounded-full bg-secondary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-secondary text-3xl">emoji_events</span>
+      </div>
+      <h4 class="font-subhead-lg text-white mb-2">Winner Titles</h4>
+      <p class="text-on-surface-variant text-sm">Earn your place in our Hall of Fame with exclusive titles.</p>
+    </div>
+    <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center group hover:border-secondary/50 transition-all">
+      <div class="w-16 h-16 rounded-full bg-secondary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-secondary text-3xl">photo_camera</span>
+      </div>
+      <h4 class="font-subhead-lg text-white mb-2">Photos &amp; Videos</h4>
+      <p class="text-on-surface-variant text-sm">Professional coverage of your best gaming moments.</p>
+    </div>
+    <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center group hover:border-secondary/50 transition-all">
+      <div class="w-16 h-16 rounded-full bg-secondary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-secondary text-3xl">star</span>
+      </div>
+      <h4 class="font-subhead-lg text-white mb-2">Amazing Experience</h4>
+      <p class="text-on-surface-variant text-sm">World-class setups and a vibrant community atmosphere.</p>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-secondary/20 pt-section-gap pb-12 px-5 md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-16">
+<div class="space-y-6">
+<div class="font-display-hero text-headline-md text-secondary">AVSM GROUPS</div>
+<p class="text-on-surface-variant font-body-md text-body-md">Leading the way in construction, real estate, and futuristic digital entertainment.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-secondary/30 flex items-center justify-center hover:scale-110 hover:shadow-[0_0_15px_rgba(246,190,57,0.4)] transition-all" href="#">
+<span class="material-symbols-outlined text-secondary text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-secondary/30 flex items-center justify-center hover:scale-110 hover:shadow-[0_0_15px_rgba(246,190,57,0.4)] transition-all" href="#">
+<span class="material-symbols-outlined text-secondary text-sm">groups</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-secondary/30 flex items-center justify-center hover:scale-110 hover:shadow-[0_0_15px_rgba(246,190,57,0.4)] transition-all" href="#">
+<span class="material-symbols-outlined text-secondary text-sm">campaign</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-secondary uppercase">Quick Links</h4>
+<ul class="space-y-3">
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 inline-block" href="#">Who We Are</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 inline-block" href="#">Our Businesses</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 inline-block" href="#">Projects</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 inline-block" href="#">Careers</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-secondary uppercase">Contact</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">call</span>
+<span class="">93617 04416</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span class="">Premium Arena, Chennai</span>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-secondary uppercase">Newsletter</h4>
+<p class="text-on-surface-variant text-sm">Get early access to tournaments and special gaming combos.</p>
+<div class="flex">
+<input class="bg-white/5 border border-white/10 rounded-l-lg p-3 w-full focus:ring-1 focus:ring-secondary focus:border-secondary outline-none text-white" placeholder="Email" type="email">
+<button class="bg-secondary text-on-secondary px-4 rounded-r-lg"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant text-sm">© 2024 AVSM Groups. All Rights Reserved.</p>
+<div class="flex gap-6 text-sm">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms &amp; Conditions</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Cookie Policy</a>
+</div>
+</div>
+</footer>
+<!-- FAB -->
+<button class="fixed bottom-8 right-8 w-16 h-16 rounded-full gaming-gradient gaming-glow text-white z-40 shadow-2xl flex items-center justify-center transition-transform hover:scale-110 active:scale-90">
+<span class="material-symbols-outlined text-3xl">chat_bubble</span>
+</button>
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const closeDrawer = document.getElementById('close-drawer');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+
+        menuToggle.addEventListener('click', () => {
+            mobileDrawer.style.right = '0';
+        });
+
+        closeDrawer.addEventListener('click', () => {
+            mobileDrawer.style.right = '-100%';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (!mobileDrawer.contains(e.target) && e.target !== menuToggle && !menuToggle.contains(e.target)) {
+                mobileDrawer.style.right = '-100%';
+            }
+        });
+    </script>
+
+
+
+
+
+
+</body></html>

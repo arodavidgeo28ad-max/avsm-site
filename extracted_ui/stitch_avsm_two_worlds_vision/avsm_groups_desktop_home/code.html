@@ -1,0 +1,308 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Poppins:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#490080",
+                        "on-tertiary-container": "#a04def",
+                        "primary-fixed-dim": "#c3c5da",
+                        "secondary-fixed": "#ffdfa0",
+                        "tertiary-fixed-dim": "#ddb7ff",
+                        "on-background": "#e5e2e3",
+                        "on-secondary-container": "#433000",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "primary-fixed": "#dfe1f6",
+                        "surface-container": "#201f21",
+                        "on-tertiary-fixed": "#2c0051",
+                        "on-secondary-fixed": "#261a00",
+                        "on-surface": "#e5e2e3",
+                        "tertiary": "#ddb7ff",
+                        "on-secondary": "#402d00",
+                        "surface-tint": "#c3c5da",
+                        "inverse-on-surface": "#313031",
+                        "tertiary-fixed": "#f0dbff",
+                        "primary-container": "#050816",
+                        "primary": "#c3c5da",
+                        "surface-bright": "#3a393a",
+                        "background": "#131314",
+                        "outline-variant": "#46464c",
+                        "surface-container-high": "#2a2a2b",
+                        "on-surface-variant": "#c7c6cd",
+                        "surface-variant": "#353436",
+                        "secondary-container": "#c59300",
+                        "on-error": "#690005",
+                        "on-primary-container": "#75788a",
+                        "surface-container-low": "#1c1b1d",
+                        "on-primary-fixed": "#171b2a",
+                        "error-container": "#93000a",
+                        "surface": "#131314",
+                        "surface-container-highest": "#353436",
+                        "outline": "#919097",
+                        "on-tertiary-fixed-variant": "#6900b3",
+                        "inverse-primary": "#5a5e6f",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#120026",
+                        "on-primary-fixed-variant": "#434657",
+                        "surface-container-lowest": "#0e0e0f",
+                        "secondary": "#f6be39",
+                        "surface-dim": "#131314",
+                        "on-primary": "#2c303f",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#f6be39",
+                        "inverse-surface": "#e5e2e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "component-gap": "32px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "subhead-lg": ["Poppins"],
+                        "display-hero": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "label-caps": ["Poppins"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "subhead-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                        "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    }catch(_e){}</script></head><body class="bg-background text-on-background selection:bg-secondary selection:text-on-secondary overflow-x-hidden">
+
+<!-- Top Navigation Bar (Desktop Optimized) -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 md:px-margin-desktop h-20 bg-background/40 backdrop-blur-xl border-b border-white/5 z-50">
+    <div class="flex items-center gap-2">
+        <span class="font-display-hero text-2xl font-extrabold bg-gradient-to-br from-secondary to-secondary-container bg-clip-text text-transparent">AVSM GROUPS</span>
+    </div>
+    <nav class="hidden lg:flex items-center gap-8">
+        <a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-label-caps text-label-caps" href="#">HOME</a>
+        <a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#about">WHO WE ARE</a>
+        <a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">DIVISIONS</a>
+        <a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">PORTFOLIO</a>
+        <a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors font-label-caps text-label-caps" href="#">CONTACT</a>
+    </nav>
+    <div class="flex items-center gap-6">
+        
+        <button class="lg:hidden text-secondary" onclick="toggleMenu()">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Navigation Drawer -->
+<div class="fixed right-[-100%] top-0 h-full w-80 z-[60] p-8 bg-surface-container-lowest backdrop-blur-3xl border-l border-white/10 transition-all duration-500 shadow-2xl" id="drawer">
+    <div class="flex justify-between items-center mb-16">
+        <span class="font-display-hero text-xl text-secondary">AVSM GROUPS</span>
+        <button onclick="toggleMenu()" class=""><span class="material-symbols-outlined text-secondary text-3xl">close</span></button>
+    </div>
+    <div class="space-y-8">
+        <a class="flex items-center gap-4 text-secondary font-subhead-lg text-subhead-lg" href="#">HOME</a>
+        <a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg" href="#about">WHO WE ARE</a>
+        <a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg" href="#">DIVISIONS</a>
+        <a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg text-subhead-lg" href="#">CONTACT</a>
+    </div>
+</div>
+
+<main>
+    <!-- Split Hero Section (Side-by-Side on Desktop) -->
+    <section class="relative h-screen min-h-[700px] overflow-hidden flex flex-col md:flex-row">
+        <!-- Interactive Background Shader -->
+        <div class="absolute inset-0 z-0 pointer-events-none">
+            {{DATA:SCREEN:SCREEN_39}}
+        </div>
+
+        <!-- Construction Half (Left) -->
+        <div class="relative w-full h-1/2 md:h-full md:w-1/2 group overflow-hidden border-b md:border-b-0 md:border-r border-white/5">
+            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105 opacity-70 mix-blend-overlay brightness-110" data-alt="Massive golden construction site sunset" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAqBy_j6pkJiW8LcqrF9KM3fDY4QBeI9ERy3ManXV3ULHMqNBfDmVwoyUhLMJDENTaGR4BgTr6JJgXiiiKb6jGG-FuXzreBIW5FVItD4ZmXN5edvVT6lD4A7hxAGeF7t3emYZL3WS9ut3lkb5qSgpPHMtt0BK4pE2gExpPZhlGC82Snxaqo0mnilngw_2forgWVNz5Ar2YL5Ueb5IOVNDLuI_fxuotA2pFMNNRBhYxwZbaQDRqihNZZpvMcXToPdKtSI4v-FVUoBno&quot;);"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-background/80 via-background/20 to-transparent"></div>
+            
+            <div class="relative h-full flex flex-col justify-center items-start px-8 md:px-20 z-10">
+                <div class="luxury-glass p-8 rounded-2xl glow-gold border-secondary/20 max-w-lg transform transition-transform duration-500 hover:-translate-y-2">
+                    <span class="material-symbols-outlined text-secondary text-5xl mb-4">architecture</span>
+                    <h2 class="font-display-hero text-3xl md:text-4xl text-secondary mb-3 font-bold">AVSM CONSTRUCTION</h2>
+                    <p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">Pioneering structural excellence and sustainable urban landscapes through innovative engineering.</p>
+                    <button class="group flex items-center gap-3 bg-secondary text-on-secondary px-8 py-4 rounded-full font-bold hover:shadow-lg hover:shadow-secondary/30 transition-all uppercase tracking-widest text-xs">
+                        EXPLORE CONSTRUCTION 
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_right_alt</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gaming Half (Right)-->
+        <div class="relative w-full h-1/2 md:h-full md:w-1/2 group overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105 opacity-70 mix-blend-overlay brightness-110" data-alt="Neon gaming arena setup" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBeHyYumQyvNem-hwaHFnDHq-tPL-9VuMzE3T6K9r7fJr89XmY8FuwUshJ40kK3u3RaNyY7-vZq993yxG-hvWzhQ8bGmgNA_rCTSEzPiBLuRdmZp0WqRYU_Ms2lPDeW_iHvR9iEGcO4e7MM5NPRCzCx4z1A_tLHm__FmNDHa7qei--wdkoWNEd7McAqPlj0KIdene92H4iIsAawgfEhDPgDjpQeFONrF-8RGEoVdOofMqdGDn9LeXwg2gqR6gtRQ9do9IC5dN1zcyo&quot;);"></div>
+            <div class="absolute inset-0 bg-gradient-to-l from-background/80 via-background/20 to-transparent"></div>
+
+            <div class="relative h-full flex flex-col justify-center items-end px-8 md:px-20 z-10 text-right">
+                <div class="luxury-glass p-8 rounded-2xl glow-purple border-on-tertiary-container/20 max-w-lg transform transition-transform duration-500 hover:-translate-y-2">
+                    <span class="material-symbols-outlined text-on-tertiary-container text-5xl mb-4">sports_esports</span>
+                    <h2 class="font-display-hero text-3xl md:text-4xl text-on-tertiary-container mb-3 font-bold">AVSM GAMING ARENA</h2>
+                    <p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">Immersive digital environments and premium E-sports infrastructure for the next generation of athletes.</p>
+                    <button class="group flex items-center gap-3 ml-auto bg-on-tertiary-container text-white px-8 py-4 rounded-full font-bold hover:shadow-lg hover:shadow-on-tertiary-container/30 transition-all uppercase tracking-widest text-xs">
+                        ENTER GAMING ARENA 
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_right_alt</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Centered Brand Mark Intersection -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
+            <div class="flex flex-col items-center text-center">
+                <div class="animated-beam mb-6 hidden md:block"></div>
+                <div class="p-4 md:p-8 rounded-full luxury-glass border-white/20 shadow-2xl scale-75 md:scale-100 bg-background/60 backdrop-blur-3xl border">
+                    <div class="w-24 h-24 md:w-32 md:h-32 flex flex-col items-center justify-center">
+                        <span class="font-display-hero text-3xl md:text-4xl font-extrabold text-white">AVSM</span>
+                        <div class="h-0.5 w-12 bg-secondary my-1"></div>
+                    </div>
+                </div>
+                <div class="mt-8 px-4">
+                    <h1 class="font-display-hero text-2xl md:text-4xl text-white font-bold tracking-[0.3em] uppercase">AVSM GROUPS</h1>
+                    <p class="font-subhead-lg text-white/70 mt-4 tracking-widest text-sm md:text-base">TWO WORLDS. <span class="text-secondary font-bold">ONE VISION.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are Section (Desktop Optimized) -->
+    <section id="about" class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-on-tertiary-container/5 blur-[120px] rounded-full"></div>
+        
+        <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
+            <div>
+                <span class="font-label-caps text-secondary tracking-[0.2em] uppercase text-sm mb-6 block">KINETIC LUXURY</span>
+                <h2 class="font-display-hero text-4xl md:text-5xl lg:text-6xl text-white font-extrabold leading-tight mb-8">BUILDING TOMORROW. CREATING EXPERIENCES.</h2>
+                <p class="font-body-lg text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+                    At AVSM Groups, we converge the physical and digital realms. We are committed to uncompromised quality, relentless innovation, and absolute client satisfaction across our multi-faceted industrial footprint.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-white/5 border border-white/10 hover:bg-white/10 text-white px-8 py-3 rounded-full font-bold transition-all">OUR STORY</button>
+                    <button class="text-secondary flex items-center gap-2 font-bold px-8 py-3 hover:translate-x-2 transition-transform">VIEW VENTURES <span class="material-symbols-outlined">north_east</span></button>
+                </div>
+            </div>
+            
+            <!-- Stats Bento Grid (4-column on desktop) -->
+            <div class="grid grid-cols-2 gap-6">
+                <div class="luxury-glass p-8 rounded-2xl group hover:border-secondary/50 transition-all">
+                    <span class="material-symbols-outlined text-secondary text-4xl mb-4 block">location_city</span>
+                    <h3 class="font-display-hero text-4xl text-white font-bold">50+</h3>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant mt-2 uppercase tracking-widest">Projects Delivered</p>
+                </div>
+                <div class="luxury-glass p-8 rounded-2xl group hover:border-on-tertiary-container/50 transition-all">
+                    <span class="material-symbols-outlined text-on-tertiary-container text-4xl mb-4 block">sports_esports</span>
+                    <h3 class="font-display-hero text-4xl text-white font-bold">12+</h3>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant mt-2 uppercase tracking-widest">Gaming Centers</p>
+                </div>
+                <div class="luxury-glass p-8 rounded-2xl group hover:border-secondary/50 transition-all">
+                    <span class="material-symbols-outlined text-secondary text-4xl mb-4 block">groups</span>
+                    <h3 class="font-display-hero text-4xl text-white font-bold">100+</h3>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant mt-2 uppercase tracking-widest">Elite Partners</p>
+                </div>
+                <div class="luxury-glass p-8 rounded-2xl group hover:border-on-tertiary-container/50 transition-all">
+                    <span class="material-symbols-outlined text-on-tertiary-container text-4xl mb-4 block">workspace_premium</span>
+                    <h3 class="font-display-hero text-4xl text-white font-bold">20+</h3>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant mt-2 uppercase tracking-widest">Industry Awards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer (Desktop Optimized) -->
+<footer class="w-full bg-surface-container-lowest border-t border-white/5 pt-24 pb-12">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+        <div class="space-y-8 lg:col-span-1">
+            <span class="font-display-hero text-2xl font-extrabold text-secondary block">AVSM GROUPS</span>
+            <p class="font-body-md text-on-surface-variant leading-relaxed opacity-70">
+                Pioneering excellence across infrastructure and entertainment. We build the foundations of the physical world and the platforms of the digital one.
+            </p>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-all">
+                    <span class="material-symbols-outlined text-lg">share</span>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-all">
+                    <span class="material-symbols-outlined text-lg">public</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:ml-auto">
+            <h4 class="font-display-hero text-sm font-bold text-white mb-8 uppercase tracking-widest">Divisions</h4>
+            <ul class="space-y-4 font-body-md text-sm text-on-surface-variant">
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">AVSM Construction</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Gaming Arena</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Real Estate Advisory</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">E-Sports Events</a></li>
+            </ul>
+        </div>
+
+        <div class="lg:ml-auto">
+            <h4 class="font-display-hero text-sm font-bold text-white mb-8 uppercase tracking-widest">Navigation</h4>
+            <ul class="space-y-4 font-body-md text-sm text-on-surface-variant">
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Portfolio</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Client Portal</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Careers</a></li>
+                <li class=""><a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="lg:ml-auto">
+            <h4 class="font-display-hero text-sm font-bold text-white mb-8 uppercase tracking-widest">Contact</h4>
+            <ul class="space-y-6 font-body-md text-sm text-on-surface-variant">
+                <li class="flex gap-4 items-start">
+                    <span class="material-symbols-outlined text-secondary text-xl">call</span>
+                    <span class="opacity-80">+91 93617 04416</span>
+                </li>
+                <li class="flex gap-4 items-start">
+                    <span class="material-symbols-outlined text-secondary text-xl">alternate_email</span>
+                    <span class="opacity-80">info@avsmgroups.com</span>
+                </li>
+                <li class="flex gap-4 items-start">
+                    <span class="material-symbols-outlined text-secondary text-xl">location_on</span>
+                    <span class="opacity-80"><strong data-start="73" data-end="88">AVSM Groups</strong><br data-start="88" data-end="91">
+M90, TNHB Colony, Stage 2,<br data-start="117" data-end="120">
+Tirunelveli - 627011,<br data-start="141" data-end="144">
+Tamil Nadu</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">© 2024 AVSM Groups. Excellence through Vision.</p>
+        <div class="flex gap-8 text-[10px] font-label-caps text-on-surface-variant uppercase tracking-widest">
+            <a href="#" class="hover:text-white transition-colors">Term of Service</a>
+            <a href="#" class="hover:text-white transition-colors">Legal Info</a>
+        </div>
+    </div>
+</footer>
+
+<script class="">
+    function toggleMenu() {
+        const drawer = document.getElementById('drawer');
+        if (drawer.style.right === '0px') {
+            drawer.style.right = '-100%';
+        } else {</script></body></html>

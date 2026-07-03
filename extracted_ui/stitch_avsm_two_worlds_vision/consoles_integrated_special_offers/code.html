@@ -1,0 +1,509 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AVSM GROUPS | Consoles &amp; Pricing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Poppins:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#490080",
+                    "on-tertiary-container": "#a04def",
+                    "primary-fixed-dim": "#c3c5da",
+                    "secondary-fixed": "#ffdfa0",
+                    "tertiary-fixed-dim": "#ddb7ff",
+                    "on-background": "#e5e2e3",
+                    "on-secondary-container": "#433000",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "primary-fixed": "#dfe1f6",
+                    "surface-container": "#201f21",
+                    "on-tertiary-fixed": "#2c0051",
+                    "on-secondary-fixed": "#261a00",
+                    "on-surface": "#e5e2e3",
+                    "tertiary": "#ddb7ff",
+                    "on-secondary": "#402d00",
+                    "surface-tint": "#c3c5da",
+                    "inverse-on-surface": "#313031",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-container": "#050816",
+                    "primary": "#c3c5da",
+                    "surface-bright": "#3a393a",
+                    "background": "#131314",
+                    "outline-variant": "#46464c",
+                    "surface-container-high": "#2a2a2b",
+                    "on-surface-variant": "#c7c6cd",
+                    "surface-variant": "#353436",
+                    "secondary-container": "#c59300",
+                    "on-error": "#690005",
+                    "on-primary-container": "#75788a",
+                    "surface-container-low": "#1c1b1d",
+                    "on-primary-fixed": "#171b2a",
+                    "error-container": "#93000a",
+                    "surface": "#131314",
+                    "surface-container-highest": "#353436",
+                    "outline": "#919097",
+                    "on-tertiary-fixed-variant": "#6900b3",
+                    "inverse-primary": "#5a5e6f",
+                    "error": "#ffb4ab",
+                    "tertiary-container": "#120026",
+                    "on-primary-fixed-variant": "#434657",
+                    "surface-container-lowest": "#0e0e0f",
+                    "secondary": "#f6be39",
+                    "surface-dim": "#131314",
+                    "on-primary": "#2c303f",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#f6be39",
+                    "inverse-surface": "#e5e2e3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "component-gap": "32px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "section-gap": "120px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "subhead-lg": ["Poppins"],
+                    "display-hero": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "label-caps": ["Poppins"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "subhead-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #050816;
+            color: #e5e2e3;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: #f6be39;
+            box-shadow: 0 0 30px rgba(246, 190, 57, 0.15);
+            transform: translateY(-8px);
+        }
+        .gaming-gradient-bg {
+            background: radial-gradient(circle at 50% 50%, rgba(160, 77, 239, 0.1) 0%, transparent 70%);
+        }
+        .compact-list-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 8px 0;
+        }
+        .compact-list-item:last-child {
+            border-bottom: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md" data-mode="connect">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-background/20 backdrop-blur-xl border-b border-white/10 z-50">
+<div class="font-display-hero text-headline-md bg-gradient-to-br from-secondary to-secondary-container bg-clip-text text-transparent">AVSM GROUPS</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors" href="#">Who We Are</a>
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1" href="#">Our Businesses</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors" href="#">Projects</a>
+<a class="text-on-surface-variant font-medium hover:text-on-surface transition-colors" href="#">Careers</a>
+</nav>
+
+<button class="md:hidden text-secondary material-symbols-outlined text-3xl" id="menuToggle">
+            menu
+        </button>
+</header>
+<!-- Side Navigation Drawer (Mobile) -->
+<div class="fixed right-0 top-0 h-full w-80 bg-surface-container-lowest backdrop-blur-2xl border-l border-white/10 shadow-2xl z-[60] p-8 translate-x-full transition-transform duration-300 ease-out" id="sideNav" style="transform: translateX(100%);">
+<div class="flex justify-between items-center mb-12">
+<span class="font-headline-md text-secondary">AVSM GROUPS</span>
+<button class="material-symbols-outlined text-secondary" onclick="toggleMenu()">close</button>
+</div>
+<ul class="space-y-6">
+<li class=""><a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg hover:text-secondary" href="#"><span class="material-symbols-outlined">info</span> Who We Are</a></li>
+<li class="bg-secondary-container/20 text-secondary rounded-lg p-3"><a class="flex items-center gap-4 font-subhead-lg" href="#"><span class="material-symbols-outlined">business_center</span> Our Businesses</a></li>
+<li class=""><a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg hover:text-secondary" href="#"><span class="material-symbols-outlined">architecture</span> Projects</a></li>
+<li class=""><a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg hover:text-secondary" href="#"><span class="material-symbols-outlined">work</span> Careers</a></li>
+<li class=""><a class="flex items-center gap-4 text-on-surface-variant font-subhead-lg hover:text-secondary" href="#"><span class="material-symbols-outlined">mail</span> Contact</a></li>
+</ul>
+</div>
+<main class="pt-32 gaming-gradient-bg" style="background-image: radial-gradient(circle at 99.2308% 1.71657%, rgba(160, 77, 239, 0.15) 0%, transparent 50%);">
+<!-- Hero Title Section -->
+<section class="container mx-auto px-margin-mobile md:px-margin-desktop mb-24 text-center">
+<h2 class="font-label-caps text-secondary tracking-widest mb-4">CHOOSE YOUR WEAPON OF CHOICE</h2>
+<h1 class="font-display-hero text-headline-lg-mobile md:text-display-hero text-on-surface mb-6 uppercase">OUR CONSOLES</h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant text-body-lg">The ultimate destination for next-gen gaming with PS2, PS4, and PS5 Pro. Experience high-octane performance in our cinematic dark luxury arena.</p>
+</section>
+<!-- Console Cards Grid -->
+<section class="container mx-auto px-margin-mobile md:px-margin-desktop flex overflow-x-auto snap-x snap-mandatory gap-gutter mb-section-gap pb-8 no-scrollbar">
+<!-- PS2 Card -->
+<div class="glass-card rounded-2xl p-8 flex flex-col items-center text-center group flex-none w-[85%] md:w-[30%] snap-center">
+<div class="h-64 mb-8 w-full flex items-center justify-center overflow-hidden">
+<img alt="PS2" class="object-contain h-full group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcDTdK1vvCpq3jbAP9R9e-G2MYc-zxwoC7PWljhBfdIKhmC6905QCWlCc-dipnkp8qsUntybp1Nr5y-kBmwVwts3rm8R5FVLFfOeYsY0aYClR3FgvnHmSo2iRvs0e29uKbHSZHCDViRyrQf3XpG40a-L3m4LW1_0DTvsiJkUp-JtZ-eKlVJ_wvn7mPJAcAk1zc0sJ-EX-WYwg5BUKW_VPCGBJWXTeyjOlAm4r4n3h6Uis6i__LpyUQso0_53ZFSuMPUim89QbaKWk">
+</div>
+<h3 class="font-headline-md text-on-surface mb-1">PS2</h3>
+<p class="font-label-caps text-secondary mb-6">CLASSIC GAMING</p>
+<div class="w-full mb-8 text-sm">
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">30 Minutes</span>
+<span class="font-bold text-secondary">₹20</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">60 Minutes</span>
+<span class="font-bold text-secondary">₹30</span>
+</div>
+</div>
+<button class="mt-auto w-full border border-secondary text-secondary font-label-caps py-4 rounded-xl hover:bg-secondary hover:text-on-secondary transition-all">BOOK NOW</button>
+</div>
+<!-- PS4 Driving Simulator Card -->
+<div class="glass-card rounded-2xl p-8 flex flex-col items-center text-center group flex-none w-[85%] md:w-[30%] snap-center">
+<div class="h-64 mb-8 w-full flex items-center justify-center overflow-hidden">
+<img alt="PS4 Driving Simulator" class="object-contain h-full group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-v1Oz59WlpyVXd7ackLc2k5sU87CC035rkXihF_mUSq9QinlRMngIuI17WOjiqQgPCjrLbAhRnoDOvC_z3stuYOTx1T1LWV4r4vIBO1Ek1eDQkBJUpwRwoZAloqRGRcBRQ_hnDFVyjAZdPBXYsGXlqO20kYt9gI0gIrR6LDdR6AYjs6ubWTAmPAXgigdTIjxSp858ZtmiiOCqtaGftA9x_NiPnKkgXbaHb-QF8sSvPxmB_ZHXoEQ4lJXznWUcD_mTZ2QT9A-efaE">
+</div>
+<h3 class="font-headline-md text-on-surface mb-1">PS4</h3>
+<p class="font-label-caps text-secondary mb-6">DRIVING SIMULATOR</p>
+<div class="w-full mb-8 text-sm">
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">30 Minutes</span>
+<span class="font-bold text-secondary">₹100</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">60 Minutes</span>
+<span class="font-bold text-secondary">₹150</span>
+</div>
+</div>
+<div class="mt-auto w-full bg-secondary/10 border border-secondary/30 py-4 rounded-xl font-label-caps text-secondary text-center">BEST VALUE</div>
+</div>
+<!-- PS4 Next Gen Fun Card -->
+<div class="glass-card rounded-2xl p-8 flex flex-col items-center text-center border-secondary group relative flex-none w-[85%] md:w-[30%] snap-center">
+<div class="absolute -top-4 bg-secondary text-on-secondary-container px-4 py-1 rounded-full font-label-caps text-[10px] z-10">MOST POPULAR</div>
+<div class="h-64 mb-8 w-full flex items-center justify-center overflow-hidden">
+<img alt="PS4" class="object-contain h-full group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxH8ftnZVrH6tIJCJZzAa_I-9DIYaynQAfVOigCHtZcfRYqiG_wWbXNAEPyDu-yx1X3vPEBkDvt-7dDsbaBrLUkJOqPRO8GsmhdsO1CdDHZ-IialZjzxHYImwyHel9so1rJlSZDtMRvFUHhVJYWtgyU9Wl6XA3ErrCYQcXENpL32j2Xr67-hHH987zldYkXKCRG9F6a5YHj9PS8m1V6mUg-zxQMsJSv9keZBXSXlWGgKXLkt56Op1aWb5WXW0_CjlwEc1cukwdbac">
+</div>
+<h3 class="font-headline-md text-on-surface mb-1">PS4</h3>
+<p class="font-label-caps text-secondary mb-6">NEXT GEN FUN</p>
+<div class="w-full mb-8 text-sm">
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">1 Player (60m)</span>
+<span class="font-bold text-secondary">₹80</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">2 Players (60m)</span>
+<span class="font-bold text-secondary">₹140</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">3 Persons (60m)</span>
+<span class="font-bold text-secondary">₹160</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">4 Persons (60m)</span>
+<span class="font-bold text-secondary">₹180</span>
+</div>
+</div>
+<button class="mt-auto w-full bg-secondary text-on-secondary-container font-label-caps py-4 rounded-xl shadow-[0_0_20px_rgba(246,190,57,0.3)] hover:scale-95 transition-all">BOOK NOW</button>
+</div>
+<!-- PS5 Premium Arena Card -->
+<div class="glass-card rounded-2xl p-8 flex flex-col items-center text-center group flex-none w-[85%] md:w-[30%] snap-center">
+<div class="h-64 mb-8 w-full flex items-center justify-center overflow-hidden">
+<img alt="PS5 Pro" class="object-contain h-full group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9c7WuBTzi8AZW2hWX258KWeagaUSlsKVKuMpFG-6jDXrFI17TFCHSPXyXf2NaD4pEYUVqwoc_9j_GrY7VjXHzsYLcqGzHpL3_SY9s9lv6LimjC7MjBRd-kgMdSFPGNLG5WIGaRnwFdKDD26uVKZfUYPs-WANXJX3ul_1h7Fa3up9SUNxM7GDESZ1MDnSWPi0mId7GX0bFteG3xQIrSzYn2n4vO1jajd8BcO_pBF4bVyb_qde90IHBrgyVHnWj6W5EBglbYpF1tJs">
+</div>
+<h3 class="font-headline-md text-on-surface mb-1">PS5</h3>
+<p class="font-label-caps text-secondary mb-6">PREMIUM ARENA</p>
+<div class="w-full mb-8 text-sm">
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">1 Person (60m)</span>
+<span class="font-bold text-secondary">₹110</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">2 Persons (60m)</span>
+<span class="font-bold text-secondary">₹180</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">3 Persons (60m)</span>
+<span class="font-bold text-secondary">₹200</span>
+</div>
+<div class="compact-list-item flex justify-between items-center">
+<span class="text-on-surface-variant">4 Persons (60m)</span>
+<span class="font-bold text-secondary">₹220</span>
+</div>
+</div>
+<button class="mt-auto w-full border border-secondary text-secondary font-label-caps py-4 rounded-xl hover:bg-secondary hover:text-on-secondary transition-all">BOOK NOW</button>
+</div>
+</section>
+<!-- Detailed Pricing Section (Bento Style) -->
+<section class="container mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- PS4 Simulator -->
+<!-- PS4 Multiplayer -->
+<!-- PS5 Premium -->
+<!-- Special Combos -->
+<div class="glass-card p-8 rounded-3xl md:col-span-4 border border-secondary/30 shadow-[0_0_30px_rgba(246,190,57,0.1)] bg-surface-container-low">
+<div class="flex flex-col md:flex-row items-center justify-between mb-12 gap-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-5xl">local_offer</span>
+<div>
+<h3 class="font-display-hero text-headline-md text-on-surface uppercase tracking-tighter">SPECIAL OFFERS</h3>
+<p class="font-label-caps text-secondary text-xs">EXCLUSIVE GAMING COMBOS</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-secondary/10 border border-secondary/20 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+<span class="text-[10px] font-bold text-secondary uppercase">Best Value Guaranteed</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- PS2 COMBO OFFERS -->
+<div class="space-y-6">
+<div class="flex items-center gap-3 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-secondary">sports_esports</span>
+<h4 class="font-subhead-lg text-on-surface uppercase text-sm tracking-widest">PS2 COMBO OFFERS</h4>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+<span class="text-on-surface-variant">30 Mins + 30 Mins</span>
+<span class="font-bold text-secondary text-lg">₹40</span>
+</div>
+<div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+<span class="text-on-surface-variant">60 Mins + 30 Mins</span>
+<span class="font-bold text-secondary text-lg">₹50</span>
+</div>
+<div class="flex justify-between items-center p-4 rounded-xl bg-secondary/5 border border-secondary/20">
+<span class="text-on-surface-variant">60 Mins + 60 Mins</span>
+<span class="font-bold text-secondary text-lg">₹60</span>
+</div>
+</div>
+</div>
+<!-- PS4 DRIVING SIMULATOR OFFERS -->
+<div class="space-y-6">
+<div class="flex items-center gap-3 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-secondary">directions_car</span>
+<h4 class="font-subhead-lg text-on-surface uppercase text-sm tracking-widest">PS4 DRIVING SIMULATOR</h4>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+<span class="text-on-surface-variant">30 Mins × 2 Sessions</span>
+<span class="font-bold text-secondary text-lg">₹200</span>
+</div>
+<div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+<span class="text-on-surface-variant">60 Mins × 2 Sessions</span>
+<span class="font-bold text-secondary text-lg">₹300</span>
+</div>
+<div class="flex justify-between items-center p-4 rounded-xl bg-secondary/5 border border-secondary/20">
+<div class="flex flex-col">
+<span class="text-on-surface-variant">30 + 60 Mins</span>
+<span class="text-[10px] text-secondary font-bold uppercase">Best Value</span>
+</div>
+<span class="font-bold text-secondary text-lg">₹250</span>
+</div>
+</div>
+</div>
+<!-- PS4 MULTIPLAYER OFFERS -->
+<div class="space-y-6">
+  <div class="flex items-center gap-3 border-b border-white/10 pb-4">
+    <span class="material-symbols-outlined text-secondary">groups</span>
+    <h4 class="font-subhead-lg text-on-surface uppercase text-sm tracking-widest">PS4 MULTIPLAYER</h4>
+  </div>
+  <div class="space-y-2">
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">1 Player (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹80</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">2 Players (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹140</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">3 Players (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹160</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl bg-secondary/5 border border-secondary/20">
+      <div class="flex flex-col">
+        <span class="text-on-surface-variant">4 Players (60m)</span>
+        <span class="text-[10px] text-secondary font-bold uppercase">Best Value: ₹45 per person</span>
+      </div>
+      <span class="font-bold text-secondary text-lg">₹180</span>
+    </div>
+  </div>
+</div>
+
+<!-- PS5 MULTIPLAYER OFFERS -->
+<div class="space-y-6">
+  <div class="flex items-center gap-3 border-b border-white/10 pb-4">
+    <span class="material-symbols-outlined text-secondary">rocket_launch</span>
+    <h4 class="font-subhead-lg text-on-surface uppercase text-sm tracking-widest">PS5 MULTIPLAYER</h4>
+  </div>
+  <div class="space-y-2">
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">1 Player (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹110</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">2 Players (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹180</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl hover:bg-white/5 transition-colors border-b border-white/5">
+      <span class="text-on-surface-variant">3 Players (60m)</span>
+      <span class="font-bold text-secondary text-lg">₹200</span>
+    </div>
+    <div class="flex justify-between items-center p-4 rounded-xl bg-secondary/5 border border-secondary/20">
+      <div class="flex flex-col">
+        <span class="text-on-surface-variant">4 Players (60m)</span>
+        <span class="text-[10px] text-secondary font-bold uppercase">Best Value: ₹55 per person</span>
+      </div>
+      <span class="font-bold text-secondary text-lg">₹220</span>
+    </div>
+  </div>
+</div></div>
+<!-- Special Notes Footer -->
+<div class="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-wrap justify-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm">group_add</span>
+<span class="text-xs text-on-surface-variant">More Players = More Fun</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm">savings</span>
+<span class="text-xs text-on-surface-variant">Combo Play Saves More</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-sm">cancel</span>
+<span class="text-xs text-on-surface-variant">No Hidden Charges</span>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary-container px-8 py-4 rounded-xl font-label-caps hover:scale-105 transition-transform shadow-lg">BOOK SPECIAL COMBO</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats / Why Choose Section -->
+<section class="container mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap grid grid-cols-2 md:grid-cols-4 gap-gutter text-center">
+<div class="glass-card p-8 rounded-3xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">groups</span>
+<div class="font-display-hero text-headline-md text-on-surface">1000+</div>
+<div class="font-label-caps text-on-surface-variant text-[10px]">HAPPY GAMERS</div>
+</div>
+<div class="glass-card p-8 rounded-3xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">sports_esports</span>
+<div class="font-display-hero text-headline-md text-on-surface">20+</div>
+<div class="font-label-caps text-on-surface-variant text-[10px]">PREMIUM SETUPS</div>
+</div>
+<div class="glass-card p-8 rounded-3xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">emoji_events</span>
+<div class="font-display-hero text-headline-md text-on-surface">15+</div>
+<div class="font-label-caps text-on-surface-variant text-[10px]">TOURNAMENTS</div>
+</div>
+<div class="glass-card p-8 rounded-3xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">star</span>
+<div class="font-display-hero text-headline-md text-on-surface">5★</div>
+<div class="font-label-caps text-on-surface-variant text-[10px]">GOOGLE RATING</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter border-t border-secondary/20 bg-surface-container-lowest">
+<div class="md:col-span-1">
+<div class="font-headline-md text-secondary mb-6">AVSM GROUPS</div>
+<p class="text-on-surface-variant text-body-md mb-8">Bridging corporate prestige with high-octane gaming entertainment since 2024.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-secondary hover:scale-110 transition-transform" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-secondary hover:scale-110 transition-transform" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-secondary hover:scale-110 transition-transform" href="#"><span class="material-symbols-outlined">smart_display</span></a>
+</div>
+</div>
+<div>
+<h5 class="font-label-caps text-on-surface mb-6">EXPLORE</h5>
+<ul class="space-y-3 text-on-surface-variant font-body-md">
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Who We Are</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Our Businesses</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Gallery</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Pricing</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-on-surface mb-6">LEGAL</h5>
+<ul class="space-y-3 text-on-surface-variant font-body-md">
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Privacy Policy</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Terms &amp; Conditions</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Cookie Policy</a></li>
+<li class=""><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-on-surface mb-6">CONNECT</h5>
+<p class="text-on-surface-variant mb-2">93617 04416</p>
+<p class="text-on-surface-variant mb-6">63817 20746</p>
+<button class="w-full bg-secondary-container text-on-secondary-container py-3 rounded-lg font-label-caps">BOOK YOUR PLAYTIME</button>
+</div>
+<div class="md:col-span-4 mt-16 pt-8 border-t border-white/5 text-center text-on-surface-variant text-[12px]">
+            © 2024 AVSM Groups. All Rights Reserved.
+        </div>
+</footer>
+<script>
+        const menuToggle = document.getElementById('menuToggle');
+        const sideNav = document.getElementById('sideNav');
+        let isOpen = false;
+
+        function toggleMenu() {
+            isOpen = !isOpen;
+            if (isOpen) {
+                sideNav.style.transform = 'translateX(0)';
+            } else {
+                sideNav.style.transform = 'translateX(100%)';
+            }
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+
+        document.addEventListener('click', (e) => {
+            if (isOpen && !sideNav.contains(e.target) && !menuToggle.contains(e.target)) {
+                toggleMenu();
+            }
+        });
+
+        const hero = document.querySelector('main');
+        hero.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) * 100;
+            const y = (e.clientY / window.innerHeight) * 100;
+            hero.style.backgroundImage = `radial-gradient(circle at ${x}% ${y}%, rgba(160, 77, 239, 0.15) 0%, transparent 50%)`;
+        });
+    </script>
+
+
+
+
+</body></html>

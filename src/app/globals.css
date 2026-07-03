@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette (Cinematic Dark Luxury) */
+  --color-background: #050816;
+  --color-on-background: #e5e2e3;
+  
+  --color-primary: #c3c5da;
+  --color-on-primary: #2c303f;
+  --color-primary-container: #050816;
+  --color-on-primary-container: #75788a;
+  
+  --color-secondary: #f6be39;
+  --color-on-secondary: #402d00;
+  --color-secondary-container: #c59300;
+  --color-on-secondary-container: #433000;
+  
+  --color-tertiary: #ddb7ff;
+  --color-on-tertiary: #490080;
+  --color-tertiary-container: #120026;
+  --color-on-tertiary-container: #a04def;
+  
+  --color-surface: #131314;
+  --color-surface-dim: #131314;
+  --color-surface-bright: #3a393a;
+  --color-surface-variant: #353436;
+  --color-on-surface: #e5e2e3;
+  --color-on-surface-variant: #c7c6cd;
+  
+  --color-surface-container-lowest: #0e0e0f;
+  --color-surface-container-low: #1c1b1d;
+  --color-surface-container: #201f21;
+  --color-surface-container-high: #2a2a2b;
+  --color-surface-container-highest: #353436;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  
+  --color-outline: #919097;
+  --color-outline-variant: #46464c;
+  
+  --color-primary-fixed: #dfe1f6;
+  --color-primary-fixed-dim: #c3c5da;
+  --color-on-primary-fixed: #171b2a;
+  --color-on-primary-fixed-variant: #434657;
+  
+  --color-secondary-fixed: #ffdfa0;
+  --color-secondary-fixed-dim: #f6be39;
+  --color-on-secondary-fixed: #261a00;
+  --color-on-secondary-fixed-variant: #5c4300;
+  
+  --color-tertiary-fixed: #f0dbff;
+  --color-tertiary-fixed-dim: #ddb7ff;
+  --color-on-tertiary-fixed: #2c0051;
+  --color-on-tertiary-fixed-variant: #6900b3;
+
+  /* Typography variables connected to next/font/google in layout */
+  --font-display-hero: var(--font-montserrat);
+  --font-headline-lg: var(--font-montserrat);
+  --font-headline-lg-mobile: var(--font-montserrat);
+  --font-headline-md: var(--font-montserrat);
+  --font-subhead-lg: var(--font-poppins);
+  --font-body-lg: var(--font-inter);
+  --font-body-md: var(--font-inter);
+  --font-label-caps: var(--font-poppins);
+
+  /* Radius overrides */
+  --radius-sm: 0.25rem;
+  --radius-DEFAULT: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Layout and margins */
+  --spacing-container-max: 1440px;
+  --spacing-component-gap: 32px;
+  --spacing-margin-mobile: 20px;
+  --spacing-gutter: 24px;
+  --spacing-section-gap: 120px;
+  --spacing-margin-desktop: 80px;
+}
+
+@layer base {
+  body {
+    background-color: #050816;
+    color: #e5e2e3;
+    font-family: var(--font-inter), sans-serif;
+    overflow-x: hidden;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  /* Glassmorphism Cards */
+  .luxury-glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .glass-card:hover {
+    border-color: #f6be39;
+    box-shadow: 0 0 30px rgba(246, 190, 57, 0.15);
+    transform: translateY(-8px);
+  }
+  
+  /* Accent Glows */
+  .glow-gold {
+    box-shadow: 0 0 30px rgba(246, 190, 57, 0.15);
+  }
+  
+  .glow-purple {
+    box-shadow: 0 0 30px rgba(160, 77, 239, 0.15);
+  }
+
+  .gaming-glow {
+    box-shadow: 0 0 15px rgba(160, 77, 239, 0.5);
+  }
+  
+  /* Text Gradients */
+  .luxury-gradient-text {
+    background: linear-gradient(to bottom right, #f6be39, #c59300);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* Gaming Theme Utilities */
+  .gaming-gradient {
+    background: linear-gradient(135deg, #a04def 0%, #00d2ff 100%);
+  }
+
+  .gaming-gradient-bg {
+    background: radial-gradient(circle at 50% 50%, rgba(160, 77, 239, 0.1) 0%, transparent 70%);
+  }
+  
+  .hero-mesh {
+    background-image: radial-gradient(circle at 20% 30%, rgba(160, 77, 239, 0.15) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 70%, rgba(212, 160, 23, 0.1) 0%, transparent 50%);
+  }
+
+  /* List Styling */
+  .compact-list-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 8px 0;
+  }
+  .compact-list-item:last-child {
+    border-bottom: none;
+  }
+  
+  /* Beam Glow Animation */
+  .animated-beam {
+    width: 2px;
+    height: 120px;
+    background: linear-gradient(to bottom, transparent, #f6be39, #a04def, transparent);
+    animation: beam-move 4s infinite linear;
+    opacity: 0.8;
+  }
+  
+  @keyframes beam-move {
+    0% {
+      transform: translateY(-50px);
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(150px);
+      opacity: 0;
+    }
+  }
+
+  /* Scrollbar hiders */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}

@@ -1,0 +1,592 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AVSM GROUPS | Precision Construction &amp; Real Estate</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Poppins:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#490080",
+                        "on-tertiary-container": "#a04def",
+                        "primary-fixed-dim": "#c3c5da",
+                        "secondary-fixed": "#ffdfa0",
+                        "tertiary-fixed-dim": "#ddb7ff",
+                        "on-background": "#e5e2e3",
+                        "on-secondary-container": "#433000",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "primary-fixed": "#dfe1f6",
+                        "surface-container": "#201f21",
+                        "on-tertiary-fixed": "#2c0051",
+                        "on-secondary-fixed": "#261a00",
+                        "on-surface": "#e5e2e3",
+                        "tertiary": "#ddb7ff",
+                        "on-secondary": "#402d00",
+                        "surface-tint": "#c3c5da",
+                        "inverse-on-surface": "#313031",
+                        "tertiary-fixed": "#f0dbff",
+                        "primary-container": "#050816",
+                        "primary": "#c3c5da",
+                        "surface-bright": "#3a393a",
+                        "background": "#131314",
+                        "outline-variant": "#46464c",
+                        "surface-container-high": "#2a2a2b",
+                        "on-surface-variant": "#c7c6cd",
+                        "surface-variant": "#353436",
+                        "secondary-container": "#c59300",
+                        "on-error": "#690005",
+                        "on-primary-container": "#75788a",
+                        "surface-container-low": "#1c1b1d",
+                        "on-primary-fixed": "#171b2a",
+                        "error-container": "#93000a",
+                        "surface": "#131314",
+                        "surface-container-highest": "#353436",
+                        "outline": "#919097",
+                        "on-tertiary-fixed-variant": "#6900b3",
+                        "inverse-primary": "#5a5e6f",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#120026",
+                        "on-primary-fixed-variant": "#434657",
+                        "surface-container-lowest": "#0e0e0f",
+                        "secondary": "#f6be39",
+                        "surface-dim": "#131314",
+                        "on-primary": "#2c303f",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#f6be39",
+                        "inverse-surface": "#e5e2e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "component-gap": "32px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "subhead-lg": ["Poppins"],
+                        "display-hero": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "label-caps": ["Poppins"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "subhead-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                        "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .luxury-gradient-text {
+            background: linear-gradient(to bottom right, #f6be39, #c59300);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-clip {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        body {
+            background-color: #050816;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-margin-mobile h-20 bg-background/20 backdrop-blur-xl z-50 border-b border-white/10 md:px-margin-desktop md:h-20">
+<div class="font-display-hero text-headline-md bg-gradient-to-br from-secondary to-secondary-container bg-clip-text text-transparent">
+            AVSM GROUPS
+        </div>
+<div class="flex items-center gap-4">
+<button class="text-secondary p-2 hover:bg-white/5 rounded-full transition-all" onclick="toggleDrawer()">
+<span class="material-symbols-outlined" style="font-size: 32px;">menu</span>
+</button>
+</div>
+</header>
+<!-- Navigation Drawer -->
+<div class="fixed right-0 top-0 h-full w-80 z-[60] p-6 bg-surface-container-lowest backdrop-blur-2xl border-l border-white/10 transform translate-x-full transition-transform duration-300 ease-out" id="drawer">
+<div class="flex justify-between items-center mb-12">
+<span class="font-headline-md text-secondary">AVSM GROUPS</span>
+<button class="text-on-surface" onclick="toggleDrawer()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-4 p-4 bg-secondary-container/20 text-secondary rounded-lg font-subhead-lg text-subhead-lg" href="#">
+<span class="material-symbols-outlined">info</span> Who We Are
+            </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-white/5 rounded-lg transition-colors font-subhead-lg text-subhead-lg" href="#">
+<span class="material-symbols-outlined">business_center</span> Our Businesses
+            </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-white/5 rounded-lg transition-colors font-subhead-lg text-subhead-lg" href="#">
+<span class="material-symbols-outlined">architecture</span> Projects
+            </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-white/5 rounded-lg transition-colors font-subhead-lg text-subhead-lg" href="#">
+<span class="material-symbols-outlined">work</span> Careers
+            </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-white/5 rounded-lg transition-colors font-subhead-lg text-subhead-lg" href="#">
+<span class="material-symbols-outlined">mail</span> Contact
+            </a>
+</nav>
+<div class="absolute bottom-10 left-6 right-6">
+<button class="w-full py-4 bg-secondary text-primary-container font-bold rounded-lg uppercase tracking-wider">Get A Quote</button>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/60 z-[55] hidden backdrop-blur-sm" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex flex-col justify-end pt-32 pb-20 px-margin-mobile">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="A grand cinematic view of a luxury modern villa architectural masterpiece under construction at dusk. A towering yellow construction crane is silhouetted against a vibrant orange and blue sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWqSPWiU6-KG8cMlq0zU6hPN_jguMtt7MiDi1lqv3vXG3c3cSZ1nY6mQSqY4LhWGmvJZRWji-CJMsgmc1ScFWJZaM-rgq3UgbD6z-z7mfiUkAkQKv1MgYAHSq5Bzn_8QOYWc_hnSYPEOS5ERHihNSQnvO8iUPwXAFlcsaekWxoUr3q0I5LaEUnG8DUIIH0FCgM282vz0YGo7GfXFhRft-vjttJ-bM_s5oiRqxHe7jdA7qO_q0Uo_x7nYUoz83BOEUcAZwCH4SGELY">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+</div>
+<div class="relative z-10 space-y-6 max-w-2xl">
+<div class="flex items-center gap-2 text-secondary">
+<span class="h-px w-8 bg-secondary"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Premium Real Estate &amp; Construction</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg uppercase text-on-surface leading-tight">
+                    WE BUILD <span class="luxury-gradient-text">DREAMS</span> WITH PRECISION
+                </h1>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-lg">
+                    AVSM Construction delivers innovative and sustainable construction solutions tailored to your needs with integrity and elite craftsmanship.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="px-8 py-4 bg-secondary text-primary-container font-bold rounded-full transition-transform active:scale-95 shadow-lg shadow-secondary/20 flex items-center justify-center gap-2 group">
+                        OUR SERVICES
+                        
+</button><a href="#packages-section" class="px-8 py-4 border border-secondary/20 bg-secondary/10 backdrop-blur-md text-secondary font-bold rounded-full transition-transform active:scale-95 hover:bg-secondary/20 flex items-center justify-center gap-2">OUR PACKAGES</a>
+
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-12 px-margin-mobile relative z-20 -mt-10">
+<div class="glass-card rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="text-center space-y-2">
+<div class="text-secondary font-display-hero text-headline-md">150+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Projects Completed</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-secondary font-display-hero text-headline-md">100+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Happy Clients</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-secondary font-display-hero text-headline-md">250+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Skilled Professionals</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-secondary font-display-hero text-headline-md">20+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Years of Excellence</div>
+</div>
+</div>
+</section>
+<!-- Residential Construction Packages Section -->
+<section class="py-section-gap px-margin-mobile" id="packages-section">
+<div class="max-w-container-max mx-auto space-y-12">
+<div class="flex items-center justify-center gap-4">
+<div class="h-px flex-1 bg-secondary/20"></div>
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase text-center">OUR RESIDENTIAL <span class="text-secondary">CONSTRUCTION PACKAGES</span></h2>
+<div class="h-px flex-1 bg-secondary/20"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Basic Package -->
+<div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-white/10 group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Modern budget-friendly house design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkMlUZJgWz4SYpWfK30z4ZYn7B3DBJbKNotpGB_le8czskZiHkeAlvseaHgLj8-3WXi7yZ_UcFYMFeWvRC6bI8FagA43563L8d48bNhL2JMQFmgpVrr1q6N0kW7PaatpK7rHRSKaTfMhkEqAXP119SUbMTIMllRPhXtvZ0a5zd5UZ33Cy5Av4YAaCNR4ecywf5O4TvTdTaCWf2V78iK9fAYWaGxjXzvh-nm86nW7gQnxsVbasbFjYcEhNVI1C_3ASRIXCSiUdX1Mk">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="bg-primary-container p-4 text-center">
+<h3 class="font-bold text-on-surface tracking-widest uppercase">BASIC PACKAGE</h3>
+<div class="mt-2 inline-block bg-secondary px-4 py-1 rounded-full text-primary-container font-bold">₹1900 / sq.ft</div>
+</div>
+<div class="p-6 flex-grow space-y-4">
+<div class="text-secondary font-label-caps text-label-caps border-b border-white/10 pb-2">INCLUDES:</div>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> RCC Framed Structure</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Earthquake-Resistant Structure</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Standard Flooring Tiles</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Standard Branded Electrical Materials</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Anti-Termite Treatment</li>
+</ul>
+</div>
+<div class="p-4 bg-white/5 border-t border-white/10 text-center">
+<div class="text-secondary font-bold text-xs uppercase">BEST FOR</div>
+<div class="text-on-surface text-sm font-semibold">BUDGET-FRIENDLY HOMES</div>
+</div>
+</div>
+<!-- Premium Package -->
+<div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-white/10 group md:scale-105 z-10 shadow-xl shadow-secondary/10">
+<div class="h-48 overflow-hidden relative">
+<img alt="Premium modern family villa" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6RJkI_uOXh07J0pSi_6XSC1_Ve5-PRyRP2-FnLr_MSJSGxvMyKZ6MSD7VHtZCI3wByanp1lM2M5sfxZbNSjKeQoyjsXfp6_hIZ-GKvCGaJprlpAktpo_V3_dyTn6POfXcirzm8vBx9BhTDb7N5dUY1tC_6mrPVVd9JPtL9WRdcPzB4IqKbejptHekItA12QYm0kkxc3Z1KAa3dZSZQG0TVRoGYNSq0Gx1gm5eqSDHYMGBz4e8BZeKvN3obLRLCqxhPrO5-jqYC2c">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="bg-secondary p-4 text-center">
+<h3 class="font-bold text-primary-container tracking-widest uppercase">PREMIUM PACKAGE</h3>
+<div class="mt-2 inline-block bg-primary-container px-4 py-1 rounded-full text-secondary font-bold">₹2100 / sq.ft</div>
+</div>
+<div class="p-6 flex-grow space-y-4">
+<div class="text-secondary font-label-caps text-label-caps border-b border-white/10 pb-2">INCLUDES:</div>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Premium Elevation Finish</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Premium Vitrified Flooring Tiles</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Concealed Electrical Wiring</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Premium Sanitary Fittings</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Premium Wall Putty Finish</li>
+</ul>
+</div>
+<div class="p-4 bg-secondary/10 border-t border-secondary/20 text-center">
+<div class="text-secondary font-bold text-xs uppercase">BEST FOR</div>
+<div class="text-on-surface text-sm font-semibold">MODERN FAMILY LIVING</div>
+</div>
+</div>
+<!-- Luxury Package -->
+<div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-white/10 group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Ultra-luxury modern mansion" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCirnIYkMH0hp7zdQ5OoKf7aIk55QFISzR38A57haTSHfOCqBMKwG1Yt9FsyOsHrXrmtNZh11b3_PcjoqRUMR9TcEofaVgYqrMHhYQRt6r0ukWoxjmCD81tCXRX8QMvKQtUOwDEV70n12voT6_MxjR3acKG1igoiEHLWkdmwXIRlVV3S5NPIzqRis5zHI019W2pNAfb3l13KsdVXMzXk_kRhtJWjCTibLEhgMWE0oI_dC9n-ydBitOM73QH-4SR1igj9NuLTtrnG0A">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="bg-primary-container p-4 text-center">
+<h3 class="font-bold text-on-surface tracking-widest uppercase">LUXURY PACKAGE</h3>
+<div class="mt-2 inline-block bg-secondary px-4 py-1 rounded-full text-primary-container font-bold">₹2400 / sq.ft</div>
+</div>
+<div class="p-6 flex-grow space-y-4">
+<div class="text-secondary font-label-caps text-label-caps border-b border-white/10 pb-2">INCLUDES:</div>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Modern Luxury Elevation</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Modular Kitchen Included</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Cupboard &amp; Wardrobe Work</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> False Ceiling Provision</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Smart Interior Planning</li>
+</ul>
+</div>
+<div class="p-4 bg-white/5 border-t border-white/10 text-center">
+<div class="text-secondary font-bold text-xs uppercase">BEST FOR</div>
+<div class="text-on-surface text-sm font-semibold">PREMIUM LUXURY LIFESTYLE</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Services Consolidated Section -->
+<section class="py-section-gap px-margin-mobile bg-surface-container-low/30">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase">OUR <span class="text-secondary">SERVICES</span></h2>
+<p class="text-on-surface-variant max-w-2xl">End-to-end construction and real estate solutions tailored to modern architectural demands with integrity and precision.</p>
+</div>
+<a class="text-secondary font-label-caps text-label-caps flex items-center gap-2 hover:underline" href="#">
+                    VIEW ALL PROJECTS <span class="material-symbols-outlined">trending_flat</span>
+</a>
+</div>
+<div class="flex flex-row gap-gutter overflow-x-auto snap-x snap-mandatory scroll-smooth pb-8 [&amp;::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+<!-- Service 1: Residential Construction -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Luxurious modern residential home" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_0UcrcsU0StaAGm_AQDuL4TgdMCuthf3yeq92P5oFGcFUn9C69lOK_RMaUSyEj5dHJlK-nD7mb4QznfTrz8Dd7cjCvHBHd2R5NkytYDErehAYTcWCUvd9Mc44gpMlHjXb3NSqRo0aplsaUi6fjEy0EUGon3ekBg6WSiazqvfH8LcaYwKmqc1T6rjOdQv-828lJq8PHFU7McmT_BCVqQOtdrQCUP3K3YM2m0YkjboJ8ptLF7anDPs_QqsFVHKukZxtrRebX_vSf7w">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">home</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Residential Construction</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Building premium homes that last for generations with elite design.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 2: Commercial Projects -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Modern commercial skyscraper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgrD8ibfB2WZUcwtxt_f6HT5CHxc8-jpwLfTZJIAwAgm2zJUvN5Xso64PtDqq0SKGfg0U7S5q-87OZXajW49-H4-HHSy9hDHEh1u8E9Wu7LK3d9dRqWYZH9PzeNllf4lmTkK87QpTo8bQTW8s2NpubXrLKjUvdjMVs8SIFSF3710FPbXcC_qZ5sD_JIA1f1i48Tbzmx2N-d6aHfeiXOiCSQHGeMb-C99OmQiuoKYxNi1s-vNnDUG02xUICCTHjpjxvXwnqY2HW7VQ">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">business</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Commercial Projects</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Modern spaces for businesses to thrive, designed for efficiency.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 3: Industrial Growth -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Industrial warehouse construction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9sjN8WOlyJbm0kXMO096y1aeZ4hkcTKNLaWAz4uhL5Ew88qjhUqCQDKW63TtyvgZWin1lksLfV4dfHMWQToIAZS0b9GD74isPCDseU5UtAZdXcChg9xIwDHKdZpUcL-jFZqk7C6e30pjdkpLFm-ObP29rcZL1Txc-t4haW2tH-kaTDCNc_qf9JzgnnRuZtjeExLO3PBgmHB9OBh0vRLtv87O--kErZfTOSPzug8iEslb92oh3ZhD0bsEKrJ3WVpN2fyXh6MUjLP8">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">factory</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Industrial Growth</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Robust architectural engineering for large-scale industrial expansion.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 4: Renovation & Design -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Interior renovation in progress" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbNpb4Y6Vygvgn04oZmuVUuOKy83a4zobGNCibq4rvFpydx1me_TgD6UQV88_CspwF7cHUJiKri8xO4Gm1g8v1NcCLCGVtWG3lZVHNPp_uCyj4lW9PO_1t0B88SlHQyXntkKXVdvmP1LmBnPm0T21MYbIoQH6ubeSEAA7ciEBw_1Q8Ub9sRZ5RpAiLX9EkA5PMuFSL1lme47tvRv1cf5iOfdgMDcLkwZVJbuvcoyU_5-xGhEaxMUhpAX6fTuKb-7WSdlb9sHiuSwI">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">construction</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Renovation &amp; Design</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Transforming spaces into modern masterpieces with precision.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 5: Material Supply -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Construction material supply" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwnKlJtMtaSMXRNyBjfAG-QFlk6QO21dEvPUyW7e4TqIIPbQkT5Gb-ofUq3O-c72hr-dEQI2ClMXv21eCLBeBRd5R-J3C0F3NW0LM_KxL6JQrl1zpUZTbKY5KupagjCyNi6tCCJTuzjRf-EKcF1IlU11Mp_tJoMY4EViAV9ZEhS2FeeXKVh32Da-PIl2wxLsBIo9YdUBC8yYq9JY-oWWqNcpt2TJkvlW--cCd1VTWUa-poWr2CUh6BARNjbvn-tWmBA9Hxv2bZlTk">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">conveyor_belt</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Material Supply</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Reliable supply of high-quality cement, steel, and aggregates.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 6: Real Estate -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Real estate land development" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUfOgRmhw02GboQZgSNFZ8aISjW4mhxjJbfrWBjbP-vtb5Qv9FvXM7G4s61Fm9HC-pqeazeS447X98uAgCSZFm9fI7lSBnOoywExK2qrdL3O2H_T8obbLHPoYdByQLXDyXN5jFUC3ZyD46iocA9fCUF_gUSbKY83gKjLn6ez14uy5d0-G8_6u4Z7aauADA3pKlzgmLI3V28YrAauJ0sgluQvoTW8A-2wo8OeLomjZA2Hbcdl1_h1Vf7f9fAg8zLE5ze2UNefhPRig">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">location_city</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">Real Estate</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Premium plot sales, land development, and RERA guidance.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 7: 2D & 3D Design -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2 hover:shadow-glow-secondary flex flex-col h-full min-w-[300px] md:min-w-[350px] snap-center">
+<div class="h-56 overflow-hidden relative">
+<img alt="Architectural 3D rendering and blueprint" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATWvbI3gbJfABPzTznRNowVp0BPVKzR5J0A3TfFToH7zlXsfxPSjoLKAdi7UvT8Mt3Q7XN-r66zgnJHP16o-Fav076WYOmumerKNhghrfTWYchfRuX2O3ynRBCCr3_2f8Y6MROcgLsIyUbtUhAcF5-pALO-RyXzQKzZthXjf4PAmHrZjRzH17ZOn3n5M9Ir74SdOhhbEaQjzW7Tl-wwB0QGy7V7gkhwSQhISZQCgfnP7jTP8xLE7TnXGekbH4Aazr2n1iRoD0K11A">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-secondary/90 text-primary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+</div>
+<div class="p-6 space-y-3 flex-grow">
+<h3 class="font-subhead-lg text-subhead-lg text-on-surface uppercase text-sm tracking-widest">2D &amp; 3D Design</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Immersive 3D visualization and professional AutoCAD 2D plans.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-xs group/link pt-2" href="#">
+                            EXPLORE <span class="material-symbols-outlined text-xs group-hover/link:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-mobile">
+    <div class="max-w-container-max mx-auto space-y-12">
+        <div class="flex items-center justify-center gap-4">
+            <div class="h-px flex-1 bg-secondary/20"></div>
+            <h2 class="font-headline-md text-headline-md text-on-surface uppercase text-center">WHY CHOOSE <span class="text-secondary">AVSM GROUPS?</span></h2>
+            <div class="h-px flex-1 bg-secondary/20"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- Point 1 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center space-y-4 hover:bg-white/5 transition-colors">
+                <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined">verified</span>
+                </div>
+                <h3 class="font-bold text-on-surface text-sm uppercase tracking-wider">Quality Materials</h3>
+                <p class="text-on-surface-variant text-xs leading-relaxed">We use tested &amp; premium quality materials.</p>
+            </div>
+            <!-- Point 2 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center space-y-4 hover:bg-white/5 transition-colors">
+                <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined">visibility</span>
+                </div>
+                <h3 class="font-bold text-on-surface text-sm uppercase tracking-wider">Transparent Work</h3>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Clear communication, no hidden costs.</p>
+            </div>
+            <!-- Point 3 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center space-y-4 hover:bg-white/5 transition-colors">
+                <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined">schedule</span>
+                </div>
+                <h3 class="font-bold text-on-surface text-sm uppercase tracking-wider">On-Time Completion</h3>
+                <p class="text-on-surface-variant text-xs leading-relaxed">We value your time and deliver on schedule.</p>
+            </div>
+            <!-- Point 4 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center space-y-4 hover:bg-white/5 transition-colors">
+                <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined">engineering</span>
+                </div>
+                <h3 class="font-bold text-on-surface text-sm uppercase tracking-wider">Experienced Engineers</h3>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Skilled team with rich industry experience.</p>
+            </div>
+            <!-- Point 5 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center space-y-4 hover:bg-white/5 transition-colors">
+                <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined">sentiment_very_satisfied</span>
+                </div>
+                <h3 class="font-bold text-on-surface text-sm uppercase tracking-wider">Client Satisfaction</h3>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Your satisfaction is our biggest success.</p>
+            </div>
+        </div>
+    </div>
+</section><section class="py-24 px-margin-mobile bg-secondary-container/10 border-y border-white/5">
+<div class="max-w-4xl mx-auto text-center space-y-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">READY TO START YOUR <span class="luxury-gradient-text">NEXT PROJECT?</span></h2>
+<p class="text-on-surface-variant text-body-lg">Get a free consultation and a detailed estimate for your construction needs.</p>
+<div class="flex flex-col items-center gap-6">
+<button class="px-12 py-5 bg-secondary text-primary-container font-extrabold rounded-full text-lg shadow-2xl hover:scale-105 transition-transform">
+                        GET A FREE QUOTE
+                    </button>
+<div class="flex flex-col sm:flex-row items-center gap-8 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">call</span>
+                            93617 04416
+                        </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">mail</span>
+                            avsmgroups2024@gmail.com
+                        </div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-lowest border-t border-secondary/20 md:px-margin-desktop">
+<div class="space-y-6">
+<div class="font-headline-md text-secondary uppercase">AVSM GROUPS</div>
+<p class="text-on-surface-variant text-body-md max-w-xs">
+                Excellence in construction and real estate development since 2004. Building the future with integrity and innovation.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:scale-110 transition-transform hover:bg-secondary/20" href="#">
+<span class="material-symbols-outlined text-secondary text-xl">face_nod</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:scale-110 transition-transform hover:bg-secondary/20" href="#">
+<span class="material-symbols-outlined text-secondary text-xl">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:scale-110 transition-transform hover:bg-secondary/20" href="#">
+<span class="material-symbols-outlined text-secondary text-xl">share</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase">Our Businesses</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Construction</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Real Estate</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Material Supply</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Interior Design</a>
+</nav>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase">Quick Links</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Our Projects</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:translate-x-1 duration-200" href="#">Terms &amp; Conditions</a>
+</nav>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase">Contact Us</h4>
+<div class="text-on-surface-variant space-y-4 text-body-md">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span class="">M90, TNHB Colony, Stage 2,<br>Tirunelveli - 627011, Tamil Nadu</span>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary">call</span>
+<span class="">+91 93617 04416</span>
+</div>
+</div>
+</div>
+<div class="col-span-1 md:col-span-4 pt-12 border-t border-white/5 mt-12 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant text-sm">© 2024 AVSM Groups. All Rights Reserved.</p>
+<div class="flex gap-8">
+<a class="text-xs text-on-surface-variant hover:text-secondary transition-colors uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-xs text-on-surface-variant hover:text-secondary transition-colors uppercase tracking-widest" href="#">Terms &amp; Conditions</a>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const isOpen = !drawer.classList.contains('translate-x-full');
+            
+            if (isOpen) {
+                drawer.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            } else {
+                drawer.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+            }
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
