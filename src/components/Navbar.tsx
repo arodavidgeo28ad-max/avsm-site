@@ -66,7 +66,7 @@ export default function Navbar() {
         </div>
 
         {/* Desktop Navigation */}
-        <nav className="hidden xl:flex items-center gap-6 xxl:gap-8">
+        <nav className="hidden lg:flex items-center gap-6 xxl:gap-8">
           {navLinks.map((link) => (
             <Link
               key={link.name}
@@ -95,7 +95,7 @@ export default function Navbar() {
           {/* Mobile Menu Icon */}
           <button
             onClick={handleToggle}
-            className="xl:hidden text-secondary p-1 hover:bg-white/5 rounded-full transition-all focus:outline-none"
+            className="lg:hidden text-secondary p-1 hover:bg-white/5 rounded-full transition-all focus:outline-none"
             aria-label="Toggle navigation menu"
           >
             {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -105,7 +105,7 @@ export default function Navbar() {
 
       {/* Drawer Overlay (Mobile) */}
       <div
-        className={`fixed inset-0 bg-black/60 z-[55] backdrop-blur-sm transition-all duration-300 xl:hidden ${
+        className={`fixed inset-0 bg-black/60 z-[55] backdrop-blur-sm transition-all duration-300 lg:hidden ${
           isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         onClick={handleToggle}
@@ -113,8 +113,8 @@ export default function Navbar() {
 
       {/* Navigation Drawer (Mobile) */}
       <div
-        className={`fixed right-0 top-0 h-full w-80 z-[60] p-8 bg-surface-container-lowest backdrop-blur-3xl border-l border-white/10 shadow-2xl transition-transform duration-500 ease-out xl:hidden ${
-          isOpen ? "translate-x-0" : "translate-x-full"
+        className={`fixed right-0 top-0 h-full w-80 z-[60] p-8 bg-surface-container-lowest backdrop-blur-3xl border-l border-white/10 shadow-2xl transition-transform duration-500 ease-out lg:hidden ${
+          isOpen ? "translate-x-0" : "translate-x-full pointer-events-none"
         }`}
       >
         <div className="flex justify-between items-center mb-12">

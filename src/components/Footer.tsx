@@ -19,8 +19,8 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full bg-surface-container-lowest border-t border-white/5 pt-24 pb-12 z-10 relative">
-      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+    <footer className="w-full bg-surface-container-lowest border-t border-white/5 pt-12 pb-8 md:pt-24 md:pb-12 z-10 relative">
+      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-10 md:mb-20">
         
         {/* Brand & Socials */}
         <div className="space-y-8 lg:col-span-1">
@@ -54,10 +54,10 @@ export default function Footer() {
 
         {/* Divisions */}
         <div className="lg:ml-auto">
-          <h4 className="font-display-hero text-xs font-bold text-white mb-8 uppercase tracking-widest">
+          <h4 className="font-display-hero text-xs font-bold text-white mb-4 md:mb-8 uppercase tracking-widest">
             Divisions
           </h4>
-          <ul className="space-y-4 font-body-md text-sm text-on-surface-variant">
+          <ul className="space-y-3 md:space-y-4 font-body-md text-sm text-on-surface-variant">
             <li>
               <Link href="/construction" className="hover:text-secondary transition-colors">
                 AVSM Construction
@@ -88,10 +88,10 @@ export default function Footer() {
 
         {/* Navigation */}
         <div className="lg:ml-auto">
-          <h4 className="font-display-hero text-xs font-bold text-white mb-8 uppercase tracking-widest">
+          <h4 className="font-display-hero text-xs font-bold text-white mb-4 md:mb-8 uppercase tracking-widest">
             Navigation
           </h4>
-          <ul className="space-y-4 font-body-md text-sm text-on-surface-variant">
+          <ul className="space-y-3 md:space-y-4 font-body-md text-sm text-on-surface-variant">
             <li>
               <Link href="/about" className="hover:text-secondary transition-colors">
                 Who We Are
@@ -117,10 +117,10 @@ export default function Footer() {
 
         {/* Contact Info */}
         <div className="lg:ml-auto">
-          <h4 className="font-display-hero text-xs font-bold text-white mb-8 uppercase tracking-widest">
+          <h4 className="font-display-hero text-xs font-bold text-white mb-4 md:mb-8 uppercase tracking-widest">
             Contact Us
           </h4>
-          <ul className="space-y-6 font-body-md text-sm text-on-surface-variant">
+          <ul className="space-y-4 md:space-y-6 font-body-md text-sm text-on-surface-variant">
             <li className="flex gap-4 items-start">
               <Phone size={18} className="text-secondary shrink-0" />
               <a href="tel:+919361704416" className="opacity-80 hover:text-white transition-colors">
@@ -150,7 +150,7 @@ export default function Footer() {
       </div>
 
       {/* Footer Bottom */}
-      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-8 md:pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
         <p className="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">
           © {new Date().getFullYear()} AVSM Groups. Excellence through Vision.
         </p>
