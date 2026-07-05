@@ -6,55 +6,96 @@ import { motion, AnimatePresence } from "framer-motion";
 import Lightbox from "@/components/Lightbox";
 
 export default function Projects() {
-  const [filter, setFilter] = useState<"All" | "Construction" | "Interior" | "Real Estate">("All");
+  type FilterType = "All" | "Residential Construction" | "Commercial Construction" | "Ongoing Construction" | "Interior Works";
+  const [filter, setFilter] = useState<FilterType>("All");
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const projectItems = [
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBWqSPWiU6-KG8cMlq0zU6hPN_jguMtt7MiDi1lqv3vXG3c3cSZ1nY6mQSqY4LhWGmvJZRWji-CJMsgmc1ScFWJZaM-rgq3UgbD6z-z7mfiUkAkQKv1MgYAHSq5Bzn_8QOYWc_hnSYPEOS5ERHihNSQnvO8iUPwXAFlcsaekWxoUr3q0I5LaEUnG8DUIIH0FCgM282vz0YGo7GfXFhRft-vjttJ-bM_s5oiRqxHe7jdA7qO_q0Uo_x7nYUoz83BOEUcAZwCH4SGELY",
-      alt: "Luxury Sunset Villa - Structural Engineering",
-      category: "Construction",
+      src: "/images/projects/residential_1.jpg",
+      alt: "Premium Residential Villa Construction",
+      category: "Residential Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCkMlUZJgWz4SYpWfK30z4ZYn7B3DBJbKNotpGB_le8czskZiHkeAlvseaHgLj8-3WXi7yZ_UcFYMFeWvRC6bI8FagA43563L8d48bNhL2JMQFmgpVrr1q6N0kW7PaatpK7rHRSKaTfMhkEqAXP119SUbMTIMllRPhXtvZ0a5zd5UZ33Cy5Av4YAaCNR4ecywf5O4TvTdTaCWf2V78iK9fAYWaGxjXzvh-nm86nW7gQnxsVbasbFjYcEhNVI1C_3ASRIXCSiUdX1Mk",
-      alt: "Budget-Friendly Residential Home Layout",
-      category: "Construction",
+      src: "/images/projects/residential_2.jpg",
+      alt: "Modern Duplex Villa Exterior Design",
+      category: "Residential Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuD6RJkI_uOXh07J0pSi_6XSC1_Ve5-PRyRP2-FnLr_MSJSGxvMyKZ6MSD7VHtZCI3wByanp1lM2M5sfxZbNSjKeQoyjsXfp6_hIZ-GKvCGaJprlpAktpo_V3_dyTn6POfXcirzm8vBx9BhTDb7N5dUY1tC_6mrPVVd9JPtL9WRdcPzB4IqKbejptHekItA12QYm0kkxc3Z1KAa3dZSZQG0TVRoGYNSq0Gx1gm5eqSDHYMGBz4e8BZeKvN3obLRLCqxhPrO5-jqYC2c",
-      alt: "Premium Multi-Family Villa Construction",
-      category: "Construction",
+      src: "/images/projects/residential_3.jpg",
+      alt: "Contemporary Home Structural Project",
+      category: "Residential Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCirnIYkMH0hp7zdQ5OoKf7aIk55QFISzR38A57haTSHfOCqBMKwG1Yt9FsyOsHrXrmtNZh11b3_PcjoqRUMR9TcEofaVgYqrMHhYQRt6r0ukWoxjmCD81tCXRX8QMvKQtUOwDEV70n12voT6_MxjR3acKG1igoiEHLWkdmwXIRlVV3S5NPIzqRis5zHI019W2pNAfb3l13KsdVXMzXk_kRhtJWjCTibLEhgMWE0oI_dC9n-ydBitOM73QH-4SR1igj9NuLTtrnG0A",
-      alt: "Ultra-Luxury Mansion Frontend Elevation",
-      category: "Construction",
+      src: "/images/projects/commercial_1.jpg",
+      alt: "Commercial Infrastructure Structural Development",
+      category: "Commercial Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuB_0UcrcsU0StaAGm_AQDuL4TgdMCuthf3yeq92P5oFGcFUn9C69lOK_RMaUSyEj5dHJlK-nD7mb4QznfTrz8Dd7cjCvHBHd2R5NkytYDErehAYTcWCUvd9Mc44gpMlHjXb3NSqRo0aplsaUi6fjEy0EUGon3ekBg6WSiazqvfH8LcaYwKmqc1T6rjOdQv-828lJq8PHFU7McmT_BCVqQOtdrQCUP3K3YM2m0YkjboJ8ptLF7anDPs_QqsFVHKukZxtrRebX_vSf7w",
-      alt: "Completed Residential Home Project",
-      category: "Construction",
+      src: "/images/projects/commercial_2.jpg",
+      alt: "Modern Commercial Building Construction",
+      category: "Commercial Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCgrD8ibfB2WZUcwtxt_f6HT5CHxc8-jpwLfTZJIAwAgm2zJUvN5Xso64PtDqq0SKGfg0U7S5q-87OZXajW49-H4-HHSy9hDHEh1u8E9Wu7LK3d9dRqWYZH9PzeNllf4lmTkK87QpTo8bQTW8s2NpubXrLKjUvdjMVs8SIFSF3710FPbXcC_qZ5sD_JIA1f1i48Tbzmx2N-d6aHfeiXOiCSQHGeMb-C99OmQiuoKYxNi1s-vNnDUG02xUICCTHjpjxvXwnqY2HW7VQ",
-      alt: "Modern Commercial Infrastructure Project",
-      category: "Construction",
+      src: "/images/projects/ongoing_1.jpg",
+      alt: "Ongoing Structural Foundation Site Progress",
+      category: "Ongoing Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDbNpb4Y6Vygvgn04oZmuVUuOKy83a4zobGNCibq4rvFpydx1me_TgD6UQV88_CspwF7cHUJiKri8xO4Gm1g8v1NcCLCGVtWG3lZVHNPp_uCyj4lW9PO_1t0B88SlHQyXntkKXVdvmP1LmBnPm0T21MYbIoQH6ubeSEAA7ciEBw_1Q8Ub9sRZ5RpAiLX9EkA5PMuFSL1lme47tvRv1cf5iOfdgMDcLkwZVJbuvcoyU_5-xGhEaxMUhpAX6fTuKb-7WSdlb9sHiuSwI",
-      alt: "Bespoke Modern Living Room Renovation",
-      category: "Interior",
+      src: "/images/projects/ongoing_2.jpg",
+      alt: "Ongoing Building Column and Beam Works",
+      category: "Ongoing Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuATWvbI3gbJfABPzTznRNowVp0BPVKzR5J0A3TfFToH7zlXsfxPSjoLKAdi7UvT8Mt3Q7XN-r66zgnJHP16o-Fav076WYOmumerKNhghrfTWYchfRuX2O3ynRBCCr3_2f8Y6MROcgLsIyUbtUhAcF5-pALO-RyXzQKzZthXjf4PAmHrZjRzH17ZOn3n5M9Ir74SdOhhbEaQjzW7Tl-wwB0QGy7V7gkhwSQhISZQCgfnP7jTP8xLE7TnXGekbH4Aazr2n1iRoD0K11A",
-      alt: "AutoCAD 2D Drafting & 3D Interior Plan",
-      category: "Interior",
+      src: "/images/projects/ongoing_3.jpg",
+      alt: "Slab Concrete Pouring Site Progress",
+      category: "Ongoing Construction",
     },
     {
-      src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCUfOgRmhw02GboQZgSNFZ8aISjW4mhxjJbfrWBjbP-vtb5Qv9FvXM7G4s61Fm9HC-pqeazeS447X98uAgCSZFm9fI7lSBnOoywExK2qrdL3O2H_T8obbLHPoYdByQLXDyXN5jFUC3ZyD46iocA9fCUF_gUSbKY83gKjLn6ez14uy5d0-G8_6u4Z7aauADA3pKlzgmLI3V28YrAauJ0sgluQvoTW8A-2wo8OeLomjZA2Hbcdl1_h1Vf7f9fAg8zLE5ze2UNefhPRig",
-      alt: "Premium Plots Vetting & Layout Development",
-      category: "Real Estate",
+      src: "/images/projects/ongoing_4.jpg",
+      alt: "Ongoing Premium Villa Construction",
+      category: "Ongoing Construction",
+    },
+    {
+      src: "/images/projects/ongoing_5.jpg",
+      alt: "Ongoing Residential Project Site Work",
+      category: "Ongoing Construction",
+    },
+    {
+      src: "/images/projects/ongoing_6.jpg",
+      alt: "Site Development and Bricklaying Work",
+      category: "Ongoing Construction",
+    },
+    {
+      src: "/images/projects/ongoing_7.jpg",
+      alt: "Structural Frame Construction Progress",
+      category: "Ongoing Construction",
+    },
+    {
+      src: "/images/projects/interior_1.jpg",
+      alt: "Luxury Living Room Interior Finish",
+      category: "Interior Works",
+    },
+    {
+      src: "/images/projects/interior_2.jpg",
+      alt: "Modern Modular Kitchen Design",
+      category: "Interior Works",
+    },
+    {
+      src: "/images/projects/interior_3.jpg",
+      alt: "Bespoke Bedroom Wardrobes & Lighting",
+      category: "Interior Works",
+    },
+    {
+      src: "/images/projects/residential_4.jpg",
+      alt: "Residential House Project",
+      category: "Residential Construction",
+    },
+    {
+      src: "/images/projects/real_estate_1.jpg",
+      alt: "Ongoing Land & Site Development",
+      category: "Ongoing Construction",
     },
   ];
 
@@ -78,11 +119,12 @@ export default function Projects() {
     setCurrentIndex((prev) => (prev - 1 + projectItems.length) % projectItems.length);
   };
 
-  const categories: ("All" | "Construction" | "Interior" | "Real Estate")[] = [
+  const categories: FilterType[] = [
     "All",
-    "Construction",
-    "Interior",
-    "Real Estate",
+    "Residential Construction",
+    "Commercial Construction",
+    "Ongoing Construction",
+    "Interior Works",
   ];
 
   return (
