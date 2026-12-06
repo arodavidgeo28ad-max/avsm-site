@@ -1,7 +1,9 @@
 "use client";
 
+import { Fragment } from "react";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Share2, Globe } from "lucide-react";
+import { DISPLAY_ADDRESS_LINES, MAPS_DIRECTIONS_URL } from "@/lib/siteConfig";
 
 export default function Footer() {
   const handleShare = (e: React.MouseEvent) => {
@@ -134,16 +136,25 @@ export default function Footer() {
               </a>
             </li>
             <li className="flex gap-4 items-start">
-              <MapPin size={18} className="text-secondary shrink-0" />
-              <span className="opacity-80">
-                <strong>AVSM Groups</strong>
-                <br />
-                M90, TNHB Colony, Stage 2,
-                <br />
-                Tirunelveli - 627011,
-                <br />
-                Tamil Nadu
-              </span>
+              <a
+                href={MAPS_DIRECTIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Open in Google Maps"
+                aria-label="Open AVSM Groups location in Google Maps"
+                className="flex gap-4 items-start group"
+              >
+                <MapPin size={18} className="text-secondary shrink-0" />
+                <span className="opacity-80 group-hover:text-white transition-colors">
+                  <strong>AVSM Groups</strong>
+                  {DISPLAY_ADDRESS_LINES.map((line) => (
+                    <Fragment key={line}>
+                      <br />
+                      {line}
+                    </Fragment>
+                  ))}
+                </span>
+              </a>
             </li>
           </ul>
         </div>

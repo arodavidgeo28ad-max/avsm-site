@@ -1,8 +1,14 @@
 "use client";
 
+import { Fragment } from "react";
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import EnquiryForm from "@/components/EnquiryForm";
 import FAQ from "@/components/FAQ";
+import {
+  DISPLAY_ADDRESS_LINES,
+  MAPS_DIRECTIONS_URL,
+  MAPS_EMBED_URL,
+} from "@/lib/siteConfig";
 
 export default function Contact() {
   return (
@@ -50,17 +56,27 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex gap-4 items-start">
+              <a
+                href={MAPS_DIRECTIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Open in Google Maps"
+                aria-label="Open AVSM Groups location in Google Maps"
+                className="flex gap-4 items-start group"
+              >
                 <MapPin className="text-secondary w-5 h-5 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-white font-semibold font-subhead-lg text-xs uppercase tracking-wider">Office Location</h4>
-                  <span className="block mt-1 leading-relaxed">
-                    M90, TNHB Colony, Stage 2,
-                    <br />
-                    Tirunelveli - 627011, Tamil Nadu
+                  <span className="block mt-1 leading-relaxed group-hover:text-white transition-colors">
+                    {DISPLAY_ADDRESS_LINES.map((line, index) => (
+                      <Fragment key={line}>
+                        {index > 0 && <br />}
+                        {line}
+                      </Fragment>
+                    ))}
                   </span>
                 </div>
-              </div>
+              </a>
             </div>
 
             {/* Direct WhatsApp Trigger */}
@@ -80,7 +96,7 @@ export default function Contact() {
           {/* Maps Iframe */}
           <div className="w-full aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.025400583226!2d77.7289808!3d8.7188737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0411edb5a452ef%3A0xc3f8e43ff43cd6c9!2sTirunelveli%2C+Tamil+Nadu+627011!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              src={MAPS_EMBED_URL}
               width="100%"
               height="100%"
               style={{ border: 0 }}

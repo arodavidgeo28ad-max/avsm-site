@@ -3,6 +3,7 @@ import { Montserrat, Poppins, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/siteConfig";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -69,6 +70,12 @@ export default function RootLayout({
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
           rel="stylesheet"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(LOCAL_BUSINESS_JSON_LD),
+          }}
         />
       </head>
       <body
