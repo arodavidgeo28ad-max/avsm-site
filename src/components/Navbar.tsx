@@ -73,7 +73,9 @@ export default function Navbar() {
               href={link.href}
               className={`font-label-caps text-[11px] tracking-wider uppercase transition-all duration-300 pb-1 border-b-2 hover:text-on-surface ${
                 isActive(link.href)
-                  ? "text-secondary border-secondary font-bold"
+                  ? pathname.startsWith("/gaming")
+                    ? "text-on-surface-variant border-transparent font-medium underline decoration-[#FF00FF] decoration-2 underline-offset-[6px]"
+                    : "text-secondary border-secondary font-bold"
                   : "text-on-surface-variant border-transparent font-medium"
               }`}
             >
@@ -137,7 +139,9 @@ export default function Navbar() {
               onClick={handleToggle}
               className={`flex items-center py-2 px-3 rounded-lg font-subhead-lg text-[15px] uppercase tracking-wide transition-all ${
                 isActive(link.href)
-                  ? "bg-secondary-container/20 text-secondary font-bold"
+                  ? pathname.startsWith("/gaming")
+                    ? "text-on-surface-variant hover:bg-white/5 hover:text-on-surface font-medium underline decoration-[#FF00FF] decoration-2 underline-offset-[6px]"
+                    : "bg-secondary-container/20 text-secondary font-bold"
                   : "text-on-surface-variant hover:bg-white/5 hover:text-on-surface font-medium"
               }`}
             >
