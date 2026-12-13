@@ -11,12 +11,20 @@ export interface PricingTier {
   price: string;
 }
 
+export interface SetupImage {
+  webpSrc: string;
+  jpgSrc: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
 export interface ConsoleSetup {
   id: SetupId;
   name: string;
   categoryLabel: string;
   specsLine: string;
-  imageTodo: string;
+  image: SetupImage;
   mode: "duration" | "multiplayer";
   durations: readonly string[];
   maxPlayers: number;
@@ -29,7 +37,13 @@ export const CONSOLE_SETUPS: readonly ConsoleSetup[] = [
     name: "PS2",
     categoryLabel: "Classic Games",
     specsLine: "1 Player · 30 / 60 Minutes",
-    imageTodo: "TODO: Add real venue photo of PS2 setup",
+    image: {
+      webpSrc: "/images/gaming/ps2-setup.webp",
+      jpgSrc: "/images/gaming/ps2-setup.jpg",
+      width: 552,
+      height: 362,
+      alt: "Black Sony PlayStation 2 console with a wired DualShock 2 controller",
+    },
     mode: "duration",
     durations: ["30 Minutes", "60 Minutes"],
     maxPlayers: 1,
@@ -43,7 +57,13 @@ export const CONSOLE_SETUPS: readonly ConsoleSetup[] = [
     name: "PS4 Driving Simulator",
     categoryLabel: "Driving Simulator",
     specsLine: "1 Player · 30 / 60 Minutes",
-    imageTodo: "TODO: Add real venue photo of PS4 Driving Simulator cockpit",
+    image: {
+      webpSrc: "/images/gaming/ps4-car-simulator.webp",
+      jpgSrc: "/images/gaming/ps4-car-simulator.jpg",
+      width: 447,
+      height: 447,
+      alt: "Black racing simulator cockpit with bucket seat, steering wheel, pedals, and curved display showing a driving game",
+    },
     mode: "duration",
     durations: ["30 Minutes", "60 Minutes"],
     maxPlayers: 1,
@@ -57,7 +77,13 @@ export const CONSOLE_SETUPS: readonly ConsoleSetup[] = [
     name: "PS4 Multiplayer",
     categoryLabel: "PS4 Games",
     specsLine: "1–4 Persons · 60 Mins.",
-    imageTodo: "TODO: Add real venue photo of PS4 Multiplayer station",
+    image: {
+      webpSrc: "/images/gaming/ps4-setup.webp",
+      jpgSrc: "/images/gaming/ps4-setup.jpg",
+      width: 599,
+      height: 511,
+      alt: "Black Sony PlayStation 4 console with a DualShock 4 wireless controller",
+    },
     mode: "multiplayer",
     durations: ["60 Mins."],
     maxPlayers: 4,
@@ -73,7 +99,13 @@ export const CONSOLE_SETUPS: readonly ConsoleSetup[] = [
     name: "PS5 Pro Multiplayer",
     categoryLabel: "PS5 Games",
     specsLine: "1–4 Persons · 60 Mins.",
-    imageTodo: "TODO: Add real venue photo of PS5 Pro Multiplayer station",
+    image: {
+      webpSrc: "/images/gaming/ps5-setup.webp",
+      jpgSrc: "/images/gaming/ps5-setup.jpg",
+      width: 225,
+      height: 225,
+      alt: "White and black Sony PlayStation 5 console standing next to a DualSense wireless controller",
+    },
     mode: "multiplayer",
     durations: ["60 Mins."],
     maxPlayers: 4,

@@ -10,14 +10,19 @@ export default function PricingPanel({ setup, onSelectSetup }: PricingPanelProps
   return (
     <article className={`${styles.panel} p-6 flex flex-col justify-between gap-6`}>
       <div className="space-y-4">
-        {/* Placeholder until real venue hardware photography is supplied */}
-        <div
-          className={`${styles.mediaPlaceholderNight} aspect-[16/10]`}
-          role="img"
-          aria-label={`${setup.name} station photo placeholder`}
-        >
-          <span className={styles.eyebrow}>{setup.categoryLabel}</span>
-          <span className={styles.smallText}>{setup.imageTodo}</span>
+        <div className="aspect-[16/10] rounded-[4px] border border-[var(--ga-border)] bg-white overflow-hidden flex items-center justify-center p-3">
+          <picture className="w-full h-full flex items-center justify-center">
+            <source type="image/webp" srcSet={setup.image.webpSrc} />
+            <img
+              src={setup.image.jpgSrc}
+              width={setup.image.width}
+              height={setup.image.height}
+              loading="lazy"
+              decoding="async"
+              alt={setup.image.alt}
+              className="max-h-full max-w-full w-auto h-auto object-contain"
+            />
+          </picture>
         </div>
 
         <div className="space-y-1">
